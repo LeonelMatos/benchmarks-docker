@@ -1,8 +1,8 @@
 #!/bin/bash
-# BENCHMARKS (v4)
+# BENCHMARKS (v5)
 # Trabalho realizado para a cadeira de Virtualização e Centro de Dados
 #   Joana Moreira, Leonel Matos, Fernando Gomes
-# 16/10/2026
+# 30/11/2026
 #
 # Benchmark de máquinas virtuais: CPU (sysbench), memória (RAMspeed+STREAM),
 # disco (IOzone+fio) e, opcionalmente, rede (iperf3).
@@ -39,9 +39,8 @@
 #   benchmark_DATA.csv  resumo (média, desvio, mínimo, máximo) para tabela
 #   benchmark_DATA.log  logs de instalação e execução
 #
-# TODO
-# - parâmetro -v para mostrar as versões dos programas instalados (ou mostrar não instalados)
-#   usar versao()
+# Revisão de script:
+# Feitas modificações da versão v4 para adaptar a testes em docker containers na cloud.
 
 # --------------------------------------------------------------------------
 # Definições
@@ -55,8 +54,7 @@ REPETICOES="${REPETICOES:-10}"  #vezes que cada teste é repetido
 # levar quase 1h (ou 3h30 no Proxmox em USB)
 TEMPO="${TEMPO:-30}"            #segundos de execução do sysbench e do fio
 RAM_GB=8                        #GB usados pelo RAMspeed (precisa de RAM extra livre)
-# !Não mudar tamanho do teste RAM, VMs têm 16GB alocadas, mas o meu portátil tem 8+16GB e
-# o dual channel pode não funcionar bem em testes. Mais RAM não dá melhores resultados
+# !Não mudar tamanho do teste RAM, VMs têm 16GB alocadas
 RAM_PROCS=2                     #processos do RAMspeed
 FIO_TAMANHO=1G                  #tamanho do ficheiro de teste do fixo
 FIO_MOTOR=libaio                #motor de I/O do fio
@@ -68,7 +66,7 @@ RAMSMP="$RAMSMP_DIR/ramsmp"
 STREAM_DIR="$BASE/STREAM"
 STREAM="$STREAM_DIR/stream"
 IPERF_SERVER="$1"
-N_CPUS="$(nproc 2>/dev/null || echo 1)"
+N_CPUS="${N_CPUS:-$(nproc 2>/dev/null || echo 1)}" #threads do sysbench e do STREAM
 
 OUT_DIR="$BASE/resultados"
 mkdir -p "$OUT_DIR"
@@ -77,8 +75,11 @@ OUT="$OUT_DIR/$NOME.txt"
 CSV="$OUT_DIR/$NOME.csv"
 LOG="$OUT_DIR/$NOME.log"
 
-IOZONE_FILE="$BASE/iozone_ficheiro" #ficheiros de teste. Ficam no disco que se mede
-FIO_FILE="$BASE/fio_ficheiro"
+#Disco
+#Diretório dos ficheiros de teste
+DISCO_DIR="${DISCO_DIR:-$BASE}" 
+IOZONE_FILE="$DISCO_DIR/iozone_file"
+FIO_FILE="$DISCO_DIR/fio_file"
 
 #Sources do STREAM e do RAMspeed. O RAMspeed é verificado com SHA-256.
 STREAM_URLS="https://raw.githubusercontent.com/jeffhammond/STREAM/master/stream.c https://www.cs.virginia.edu/stream/FTP/Code/stream.c"
@@ -87,8 +88,10 @@ RAMSMP_SHA256="39fb15493fb3c293575746d56f6ab9faaa1d876d8b1f0d8e5a4042d2ace95839"
 RAMSMP_TARBALL="$BASE/ramsmp-3.5.0.tar.gz"
 
 #Check de definitions
-[[ $REPETICOES =~ ^[1-9][0-9]*$ && $TEMPO =~ ^[1-9][0-9]*$ ]] ||
-    { echo "REPETICOES e TEMPO têm de ser números inteiros maiores que 0."; exit 1; }
+[[ $REPETICOES =~ ^[1-9][0-9]*$ && $TEMPO =~ ^[1-9][0-9]*$ && $N_CPUS =~ ^[1-9][0-9]*$ ]] ||
+    { echo "REPETICOES, TEMPO e N_CPUS têm de ser números inteiros maiores que 0."; exit 1; }
+[ -d "$DISCO_DIR" ] && [ -w "$DISCO_DIR" ] ||
+    { echo "DISCO_DIR ($DISCO_DIR) não existe ou não dá para escrever."; exit 1; }
 
 TRAB="$(mktemp -d)"     #pasta temporária (apagada no fim)
 VALORES="$TRAB/valores" #resultados das execuções do teste em curso
@@ -211,6 +214,11 @@ compilar_ramsmp() {
         mkdir -p "$RAMSMP_DIR"
         tar -xzf "$RAMSMP_TARBALL" -C "$RAMSMP_DIR" --strip-components=1 || { echo "RAMspeed: a extração falhou."; return 1; }
     fi
+    #Linking
+    #De alguma forma mágica, o linker ld recusa a opção de -Wl,-O, que estraga o build.sh de RAMspeed que em sua
+    #defesa é de 2009, mas wow
+    #-O1 é equivalente e não muda o código gerado
+    sed -i 's/-Wl,-O /-Wl,-O1 /g' "$RAMSMP_DIR/build.sh"
     echo "A compilar o RAMspeed/SMP..."
     (cd "$RAMSMP_DIR" && mkdir -p temp && yes | sh build.sh Linux) >> "$LOG" 2>&1
     [ -x "$RAMSMP" ] || echo "RAMspeed: a compilação falhou (ver ${LOG#$BASE/})."
@@ -411,7 +419,7 @@ echo "grupo,metrica,unidade,n,media,desvio,min,max,tempo_s" > "$CSV"
     echo
     lsblk -d -o NAME,SIZE,ROTA,MODEL 2>/dev/null
     echo
-    echo "Disco de teste: $(df -hT "$BASE" 2>/dev/null | awk 'NR == 2 { print $1 " (" $2 "), " $5 " livres" }')"
+    echo "Disco de teste: $(df -hT "$DISCO_DIR" 2>/dev/null | awk 'NR == 2 { print $1 " (" $2 "), " $5 " livres" }')"
 
     titulo "PROGRAMAS"
     instalar_em_falta curl:curl gcc:build-essential make:build-essential sysbench:sysbench \
