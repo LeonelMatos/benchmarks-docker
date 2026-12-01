@@ -1,0 +1,47 @@
+REDE VIRTUAL DO DOCKER vs LOOPBACK
+Data: 2026-12-01, 17:12
+Máquina:AMD Ryzen 7 160, 16 threads, Ubuntu 26.10, kernel 7.3.0-11-generic
+Imagem: leonelmatos/vcd-bench:2 (iperf 3.20)
+Modo de energia: performance, ligado à corrente
+
+OBJETIVO
+A máquina nativa só tem Wi-Fi e não tem porta ethernet, por isso a comparação de rede entre máquinas ficou limitada
+(250 a 360 Mbit/s). Este teste mede só o custo da rede virtual do Docker,
+sem rede física: servidor iperf3 no próprio, cliente nativo pela interface de
+loopback e cliente no container pelo bridge docker0.
+
+COMANDOS
+# caso a firewall ufw bloqueie as ligações da rede do Docker à máquina: abrir a porta 5201
+sudo ufw allow from 172.17.0.0/16 to any port 5201 proto tcp
+
+# servidor nativo
+# 3 pares alternados, 10s por execução, 2s iniciais descartados para remover lixo
+iperf3 -s -D
+for i in 1 2 3; do
+  echo "nativo    $i: $(iperf3 -c 127.0.0.1 -t 10 -O 2 -f m | awk '/receiver/ {print $7, $8}')"
+  echo "container $i: $(docker run --rm --entrypoint iperf3 leonelmatos/vcd-bench:2 -c 172.17.0.1 -t 10 -O 2 -f m | awk '/receiver/ {print $7, $8}')"
+done
+
+# limpar
+pkill iperf3
+sudo ufw delete allow from 172.17.0.0/16 to any port 5201 proto tcp
+
+RESULTADOS (Mbit/s recebidos)
+              Exec. 1   Exec. 2   Exec. 3    Média   Desvio   CV%
+Nativo         39465     40071     40122     39886     365    0,9
+Container      37859     35779     38681     37440    1496    4,0
+
+Diferença do container face ao nativo: -6,1% na média (-4,1%, -10,7% e -3,6% em cada par)
+
+INTERPRETAÇÃO
+1. O container ficou abaixo do nativo nas três execuções e valores variam mais.
+
+2. O tráfego nativo não sai da interface de loopback; o do container atravessa o par veth,
+o bridge docker0 e as regras de firewall da máquina. Como o destino é a própria máquina
+(172.17.0.1), não há NAT: o custo vem da travessia extra pelo kernel.
+
+3. Prova de que o tráfego do container passa pela firewall: foi preciso abrir a porta 5201
+para 172.17.0.0/16; o da loopback não precisou.
+
+4. Os valores (dezenas de Gbit/s) não se comparam com uma rede física. É uma experiência
+complementar; a comparação de rede entre máquinas é feita na Google Cloud.
