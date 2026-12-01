@@ -19,19 +19,19 @@ docker build -t leonelmatos/vcd-bench:2 .
 
 #Registar o ambiente para a secção de setup do relatório
 docker info > docker-info.txt
-df -hT "$(sudo docker info --format '{{.DockerRootDir}}')"   
+df -hT "$(docker info --format '{{.DockerRootDir}}')"   
 #tem de ser a partição do teste nativo
 
 #Teste curto
 docker run --rm -it -e REPETICOES=1 -e TEMPO=5 \
-  -v "$PWD/resultados/teste:/opt/resultados" vcd-bench:1
+  -v "$PWD/resultados/teste:/opt/resultados" vcd-bench:2
 
 #Corrida completa (~1 h). O IP do servidor iperf3 é opcional
 docker run --rm -it \
-  -v "$PWD/resultados/contentor-local:/opt/resultados" vcd-bench:1 IP_DO_SERVIDOR
+  -v "$PWD/resultados/contentor-local:/opt/resultados" vcd-bench:2 IP_DO_SERVIDOR
 ```
 
-Os resultados (`.txt`, `.csv`, `.log`) ficam em `resultados/<nome>/`, com dono root:
+Caso os resultados (`.txt`, `.csv`, `.log`)  em `resultados/<nome>/`ficarem com dono root:
 `sudo chown -R "$USER": resultados` para os editar.
 
 ## Servidor iperf3 num segundo container
