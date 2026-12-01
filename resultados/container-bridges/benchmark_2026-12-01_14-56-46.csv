@@ -1,0 +1,26 @@
+grupo,metrica,unidade,n,media,desvio,min,max,tempo_s
+CPU 1 thread (sysbench),eventos,ev/s,10,5036.615,3.482,5029.270,5042.500,300.2
+CPU 1 thread (sysbench),lat p95,ms,10,0.209,0.003,0.200,0.210,300.2
+CPU 16 threads (sysbench),eventos,ev/s,10,34541.452,307.373,34332.170,35376.360,300.2
+CPU 16 threads (sysbench),lat p95,ms,10,0.468,0.004,0.460,0.470,300.2
+RAM (RAMspeed INTmem 8 GB),media,MB/s,10,19135.488,49.996,19053.470,19195.220,90.4
+RAM (STREAM 16 threads),Copy,MB/s,10,18516.820,70.028,18342.300,18598.000,5.1
+RAM (STREAM 16 threads),Scale,MB/s,10,18251.880,108.120,17999.900,18363.900,5.1
+RAM (STREAM 16 threads),Add,MB/s,10,20303.360,58.885,20166.100,20371.800,5.1
+RAM (STREAM 16 threads),Triad,MB/s,10,20450.330,101.427,20287.200,20576.300,5.1
+Disco (IOzone 1 GB bloco 4k),escrita,MiB/s,10,147.200,0.751,146.100,148.400,279.2
+Disco (IOzone 1 GB bloco 4k),leitura,MiB/s,10,133.680,1.303,130.200,134.600,279.2
+Disco seq. escrita (fio 1M),largura,MiB/s,10,806.160,60.555,711.800,909.800,355.6
+Disco seq. escrita (fio 1M),IOPS,IOPS,10,805.400,60.493,711.000,909.000,355.6
+Disco seq. escrita (fio 1M),lat p99,us,10,122473.400,506.232,122159.000,123207.000,355.6
+Disco seq. leitura (fio 1M),largura,MiB/s,10,3615.070,1.476,3612.900,3617.000,355.5
+Disco seq. leitura (fio 1M),IOPS,IOPS,10,3614.300,1.337,3612.000,3616.000,355.5
+Disco seq. leitura (fio 1M),lat p99,us,10,2850.500,17.393,2834.000,2867.000,355.5
+Disco aleat. escrita (fio 4k),largura,MiB/s,10,541.250,77.443,379.400,681.200,355.6
+Disco aleat. escrita (fio 4k),IOPS,IOPS,10,138559.700,19826.659,97119.000,174392.000,355.6
+Disco aleat. escrita (fio 4k),lat p99,us,10,292.300,52.021,250.000,436.000,355.6
+Disco aleat. leitura (fio 4k),largura,MiB/s,10,548.130,2.132,545.400,551.400,355.5
+Disco aleat. leitura (fio 4k),IOPS,IOPS,10,140319.400,548.418,139615.000,141145.000,355.5
+Disco aleat. leitura (fio 4k),lat p99,us,10,297.500,2.415,296.000,301.000,355.5
+Rede cliente->servidor (iperf3),recebido,Mbit/s,10,242.400,24.098,176.000,257.000,120.7
+Rede servidor->cliente (iperf3),recebido,Mbit/s,10,339.700,6.767,333.000,351.000,120.6

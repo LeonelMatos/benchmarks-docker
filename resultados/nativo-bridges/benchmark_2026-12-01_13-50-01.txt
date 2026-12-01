@@ -1,0 +1,247 @@
+Benchmark iniciado em: 2026-12-01 13:50:01
+Máquina: bridges
+
+==================================================
+INFORMAÇÃO DO SISTEMA
+==================================================
+Kernel: 7.3.0-11-generic
+Virtualização: none
+Uptime (a partir do arranque do kernel): 2026-11-30 15:09:04
+Startup finished in 6.252s (firmware) + 10.890s (loader) + 1.810s (kernel) + 13.761s (initrd) + 15.761s (userspace) = 48.477s 
+graphical.target reached after 15.761s in userspace.
+CPU(s):                                  16
+Model name:                              AMD Ryzen 7 160 with Radeon Graphics
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+CPU(s) scaling MHz:                      63%
+L3 cache:                                16 MiB (1 instance)
+
+               total        used        free      shared  buff/cache   available
+Mem:            22Gi       6.0Gi       7.6Gi       323Mi       9.2Gi        16Gi
+Swap:          8.0Gi          0B       8.0Gi
+
+NAME      SIZE ROTA MODEL
+loop0    63.8M    0 
+loop1       4K    0 
+loop2     573M    0 
+loop3    66.8M    0 
+loop4    14.2M    0 
+loop5   262.3M    0 
+loop6    12.7M    0 
+loop7   615.3M    0 
+loop8    91.7M    0 
+loop9     1.5M    0 
+loop10    1.5M    0 
+loop11    402M    0 
+loop12     12M    0 
+loop13   18.4M    0 
+loop14   44.7M    0 
+loop15    828K    0 
+nvme0n1 476.9G    0 SAMSUNG MZVL8512HFLU-00BH1
+
+Disco de teste: /dev/mapper/ubuntu--vg-ubuntu--lv (ext4), 354G livres
+
+==================================================
+PROGRAMAS
+==================================================
+
+  gcc            gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0
+  sysbench       sysbench 1.0.20
+  iozone         Version 3.510
+  fio            fio-3.41
+  iperf3         iperf 3.20 (cJSON 1.7.15)
+  STREAM         Revision: $Id: stream.c,v 5.10 2013/01/17 16:01:06 mccalpin Exp mccalpin $
+  RAMspeed/SMP   RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+Repetições por teste: 10
+Duração mínima: 33m 20s só com o sysbench e o fio; os outros testes acrescentam mais.
+
+== CPU 1 thread (sysbench) ==
+  [1/10]  eventos 4956 ev/s   lat p95 0.210 ms   (30 s)
+  [2/10]  eventos 5018 ev/s   lat p95 0.200 ms   (30 s)
+  [3/10]  eventos 5013 ev/s   lat p95 0.210 ms   (30 s)
+  [4/10]  eventos 5019 ev/s   lat p95 0.210 ms   (30 s)
+  [5/10]  eventos 5020 ev/s   lat p95 0.210 ms   (30 s)
+  [6/10]  eventos 5009 ev/s   lat p95 0.210 ms   (30 s)
+  [7/10]  eventos 5016 ev/s   lat p95 0.210 ms   (30 s)
+  [8/10]  eventos 5021 ev/s   lat p95 0.210 ms   (30 s)
+  [9/10]  eventos 5018 ev/s   lat p95 0.210 ms   (30 s)
+  [10/10]  eventos 5021 ev/s   lat p95 0.210 ms   (30 s)
+	Tempo deste teste: 5m 00s
+
+== CPU 16 threads (sysbench) ==
+  [1/10]  eventos 35091 ev/s   lat p95 0.470 ms   (30 s)
+  [2/10]  eventos 34447 ev/s   lat p95 0.470 ms   (30 s)
+  [3/10]  eventos 34558 ev/s   lat p95 0.470 ms   (30 s)
+  [4/10]  eventos 34536 ev/s   lat p95 0.470 ms   (30 s)
+  [5/10]  eventos 34515 ev/s   lat p95 0.470 ms   (30 s)
+  [6/10]  eventos 34513 ev/s   lat p95 0.470 ms   (30 s)
+  [7/10]  eventos 34463 ev/s   lat p95 0.470 ms   (30 s)
+  [8/10]  eventos 34510 ev/s   lat p95 0.470 ms   (30 s)
+  [9/10]  eventos 34511 ev/s   lat p95 0.470 ms   (30 s)
+  [10/10]  eventos 34487 ev/s   lat p95 0.470 ms   (30 s)
+	Tempo deste teste: 5m 00s
+
+== RAM (RAMspeed INTmem 8 GB) ==
+  [1/10]  media 19090 MB/s   (9.1 s)
+  [2/10]  media 19089 MB/s   (9.1 s)
+  [3/10]  media 19095 MB/s   (9.1 s)
+  [4/10]  media 19184 MB/s   (9.0 s)
+  [5/10]  media 19069 MB/s   (9.1 s)
+  [6/10]  media 19100 MB/s   (9.0 s)
+  [7/10]  media 19126 MB/s   (9.1 s)
+  [8/10]  media 19114 MB/s   (9.0 s)
+  [9/10]  media 19130 MB/s   (9.0 s)
+  [10/10]  media 19111 MB/s   (9.0 s)
+	Tempo deste teste: 1m 30s
+
+== RAM (STREAM 16 threads) ==
+  [1/10]  Copy 18386 MB/s   Scale 17959 MB/s   Add 20217 MB/s   Triad 20253 MB/s   (0.5 s)
+  [2/10]  Copy 18461 MB/s   Scale 18223 MB/s   Add 20060 MB/s   Triad 20472 MB/s   (0.5 s)
+  [3/10]  Copy 18391 MB/s   Scale 18260 MB/s   Add 20318 MB/s   Triad 20430 MB/s   (0.5 s)
+  [4/10]  Copy 18440 MB/s   Scale 18171 MB/s   Add 20287 MB/s   Triad 20403 MB/s   (0.5 s)
+  [5/10]  Copy 18484 MB/s   Scale 18184 MB/s   Add 20262 MB/s   Triad 20436 MB/s   (0.5 s)
+  [6/10]  Copy 18489 MB/s   Scale 18309 MB/s   Add 20133 MB/s   Triad 20506 MB/s   (0.5 s)
+  [7/10]  Copy 18516 MB/s   Scale 18391 MB/s   Add 20209 MB/s   Triad 20450 MB/s   (0.5 s)
+  [8/10]  Copy 18547 MB/s   Scale 18188 MB/s   Add 20289 MB/s   Triad 20539 MB/s   (0.5 s)
+  [9/10]  Copy 18544 MB/s   Scale 18321 MB/s   Add 20100 MB/s   Triad 20450 MB/s   (0.5 s)
+  [10/10]  Copy 18482 MB/s   Scale 18296 MB/s   Add 20289 MB/s   Triad 20389 MB/s   (0.5 s)
+	Tempo deste teste: 5.1 s
+
+== Disco (IOzone 1 GB bloco 4k) ==
+  [1/10]  escrita 150.3 MiB/s   leitura 134.3 MiB/s   (27 s)
+  [2/10]  escrita 148.2 MiB/s   leitura 135.7 MiB/s   (27 s)
+  [3/10]  escrita 148.8 MiB/s   leitura 134.1 MiB/s   (27 s)
+  [4/10]  escrita 149.3 MiB/s   leitura 134.0 MiB/s   (27 s)
+  [5/10]  escrita 149.4 MiB/s   leitura 134.8 MiB/s   (27 s)
+  [6/10]  escrita 148.0 MiB/s   leitura 133.3 MiB/s   (27 s)
+  [7/10]  escrita 148.9 MiB/s   leitura 133.1 MiB/s   (27 s)
+  [8/10]  escrita 149.2 MiB/s   leitura 134.8 MiB/s   (27 s)
+  [9/10]  escrita 149.3 MiB/s   leitura 135.6 MiB/s   (27 s)
+  [10/10]  escrita 148.9 MiB/s   leitura 134.3 MiB/s   (27 s)
+	Tempo deste teste: 4m 37s
+
+== Disco seq. escrita (fio 1M) ==
+  [1/10]  largura 797.0 MiB/s   IOPS 796.0 IOPS   lat p99 122159 us   (35 s)
+  [2/10]  largura 925.4 MiB/s   IOPS 925.0 IOPS   lat p99 107479 us   (35 s)
+  [3/10]  largura 973.7 MiB/s   IOPS 973.0 IOPS   lat p99 53215 us   (35 s)
+  [4/10]  largura 887.9 MiB/s   IOPS 887.0 IOPS   lat p99 122159 us   (35 s)
+  [5/10]  largura 866.8 MiB/s   IOPS 866.0 IOPS   lat p99 122159 us   (35 s)
+  [6/10]  largura 717.2 MiB/s   IOPS 716.0 IOPS   lat p99 122159 us   (35 s)
+  [7/10]  largura 748.3 MiB/s   IOPS 748.0 IOPS   lat p99 122159 us   (35 s)
+  [8/10]  largura 558.7 MiB/s   IOPS 558.0 IOPS   lat p99 123207 us   (35 s)
+  [9/10]  largura 733.1 MiB/s   IOPS 732.0 IOPS   lat p99 123207 us   (35 s)
+  [10/10]  largura 748.5 MiB/s   IOPS 748.0 IOPS   lat p99 123207 us   (35 s)
+	Tempo deste teste: 5m 55s
+
+== Disco seq. leitura (fio 1M) ==
+  [1/10]  largura 3788 MiB/s   IOPS 3787 IOPS   lat p99 2736 us   (35 s)
+  [2/10]  largura 3784 MiB/s   IOPS 3783 IOPS   lat p99 2736 us   (35 s)
+  [3/10]  largura 3783 MiB/s   IOPS 3782 IOPS   lat p99 2736 us   (35 s)
+  [4/10]  largura 3786 MiB/s   IOPS 3785 IOPS   lat p99 2736 us   (35 s)
+  [5/10]  largura 3786 MiB/s   IOPS 3786 IOPS   lat p99 2703 us   (35 s)
+  [6/10]  largura 3787 MiB/s   IOPS 3786 IOPS   lat p99 2703 us   (35 s)
+  [7/10]  largura 3785 MiB/s   IOPS 3784 IOPS   lat p99 2736 us   (35 s)
+  [8/10]  largura 3785 MiB/s   IOPS 3784 IOPS   lat p99 2736 us   (35 s)
+  [9/10]  largura 3785 MiB/s   IOPS 3784 IOPS   lat p99 2703 us   (35 s)
+  [10/10]  largura 3786 MiB/s   IOPS 3785 IOPS   lat p99 2736 us   (35 s)
+	Tempo deste teste: 5m 55s
+
+== Disco aleat. escrita (fio 4k) ==
+  [1/10]  largura 846.3 MiB/s   IOPS 216654 IOPS   lat p99 201.0 us   (35 s)
+  [2/10]  largura 805.3 MiB/s   IOPS 206163 IOPS   lat p99 224.0 us   (35 s)
+  [3/10]  largura 663.4 MiB/s   IOPS 169834 IOPS   lat p99 242.0 us   (35 s)
+  [4/10]  largura 590.5 MiB/s   IOPS 151164 IOPS   lat p99 259.0 us   (35 s)
+  [5/10]  largura 647.0 MiB/s   IOPS 165628 IOPS   lat p99 248.0 us   (35 s)
+  [6/10]  largura 578.3 MiB/s   IOPS 148035 IOPS   lat p99 264.0 us   (35 s)
+  [7/10]  largura 690.3 MiB/s   IOPS 176728 IOPS   lat p99 242.0 us   (35 s)
+  [8/10]  largura 697.8 MiB/s   IOPS 178636 IOPS   lat p99 244.0 us   (35 s)
+  [9/10]  largura 728.4 MiB/s   IOPS 186472 IOPS   lat p99 240.0 us   (35 s)
+  [10/10]  largura 646.7 MiB/s   IOPS 165557 IOPS   lat p99 248.0 us   (35 s)
+	Tempo deste teste: 5m 55s
+
+== Disco aleat. leitura (fio 4k) ==
+  [1/10]  largura 586.1 MiB/s   IOPS 150035 IOPS   lat p99 284.0 us   (35 s)
+  [2/10]  largura 581.6 MiB/s   IOPS 148893 IOPS   lat p99 288.0 us   (35 s)
+  [3/10]  largura 585.8 MiB/s   IOPS 149955 IOPS   lat p99 280.0 us   (35 s)
+  [4/10]  largura 583.5 MiB/s   IOPS 149375 IOPS   lat p99 284.0 us   (35 s)
+  [5/10]  largura 585.5 MiB/s   IOPS 149894 IOPS   lat p99 284.0 us   (35 s)
+  [6/10]  largura 587.0 MiB/s   IOPS 150261 IOPS   lat p99 284.0 us   (35 s)
+  [7/10]  largura 586.2 MiB/s   IOPS 150058 IOPS   lat p99 284.0 us   (35 s)
+  [8/10]  largura 585.4 MiB/s   IOPS 149855 IOPS   lat p99 284.0 us   (35 s)
+  [9/10]  largura 585.8 MiB/s   IOPS 149951 IOPS   lat p99 284.0 us   (35 s)
+  [10/10]  largura 583.9 MiB/s   IOPS 149482 IOPS   lat p99 284.0 us   (35 s)
+	Tempo deste teste: 5m 55s
+
+== Rede cliente->servidor (iperf3) ==
+  [1/10]  recebido 239.0 Mbit/s   (12 s)
+  [2/10]  recebido 245.0 Mbit/s   (12 s)
+  [3/10]  recebido 247.0 Mbit/s   (12 s)
+  [4/10]  recebido 256.0 Mbit/s   (12 s)
+  [5/10]  recebido 242.0 Mbit/s   (12 s)
+  [6/10]  recebido 253.0 Mbit/s   (12 s)
+  [7/10]  recebido 248.0 Mbit/s   (12 s)
+  [8/10]  recebido 253.0 Mbit/s   (12 s)
+  [9/10]  recebido 251.0 Mbit/s   (12 s)
+  [10/10]  recebido 257.0 Mbit/s   (12 s)
+	Tempo deste teste: 2m 00s
+
+== Rede servidor->cliente (iperf3) ==
+  [1/10]  recebido 375.0 Mbit/s   (12 s)
+  [2/10]  recebido 356.0 Mbit/s   (12 s)
+  [3/10]  recebido 344.0 Mbit/s   (12 s)
+  [4/10]  recebido 379.0 Mbit/s   (12 s)
+  [5/10]  recebido 371.0 Mbit/s   (12 s)
+  [6/10]  recebido 359.0 Mbit/s   (12 s)
+  [7/10]  recebido 356.0 Mbit/s   (12 s)
+  [8/10]  recebido 349.0 Mbit/s   (12 s)
+  [9/10]  recebido 350.0 Mbit/s   (12 s)
+  [10/10]  recebido 342.0 Mbit/s   (12 s)
+	Tempo deste teste: 2m 00s
+
+==================================================
+RESUMO FINAL
+==================================================
+    Métrica           n     Média    Desvio      CV %       Mín       Máx
+  CPU 1 thread (sysbench)  [5m 00s]
+    eventos          10      5011     19.75       0.4      4956      5021
+    lat p95          10     0.209     0.003       1.4     0.200     0.210
+  CPU 16 threads (sysbench)  [5m 00s]
+    eventos          10     34563     188.2       0.5     34447     35091
+    lat p95          10     0.470     0.000       0.0     0.470     0.470
+  RAM (RAMspeed INTmem 8 GB)  [1m 30s]
+    media            10     19111     31.43       0.2     19069     19184
+  RAM (STREAM 16 threads)  [5.1 s]
+    Copy             10     18474     56.11       0.3     18386     18547
+    Scale            10     18230     118.5       0.6     17959     18391
+    Add              10     20217     89.97       0.4     20060     20318
+    Triad            10     20433     77.46       0.4     20253     20539
+  Disco (IOzone 1 GB bloco 4k)  [4m 37s]
+    escrita          10     149.0     0.646       0.4     148.0     150.3
+    leitura          10     134.4     0.858       0.6     133.1     135.7
+  Disco seq. escrita (fio 1M)  [5m 55s]
+    largura          10     795.7     121.5      15.3     558.7     973.7
+    IOPS             10     794.9     121.5      15.3     558.0     973.0
+    lat p99          10    114111     21920      19.2     53215    123207
+  Disco seq. leitura (fio 1M)  [5m 55s]
+    largura          10      3785      1.28       0.0      3783      3788
+    IOPS             10      3785      1.51       0.0      3782      3787
+    lat p99          10      2726     15.94       0.6      2703      2736
+  Disco aleat. escrita (fio 4k)  [5m 55s]
+    largura          10     689.4     85.68      12.4     578.3     846.3
+    IOPS             10    176487     21936      12.4    148035    216654
+    lat p99          10     241.2     17.80       7.4     201.0     264.0
+  Disco aleat. leitura (fio 4k)  [5m 55s]
+    largura          10     585.1      1.61       0.3     581.6     587.0
+    IOPS             10    149776     407.1       0.3    148893    150261
+    lat p99          10     284.0      1.89       0.7     280.0     288.0
+  Rede cliente->servidor (iperf3)  [2m 00s]
+    recebido         10     249.1      5.95       2.4     239.0     257.0
+  Rede servidor->cliente (iperf3)  [2m 00s]
+    recebido         10     358.1     12.93       3.6     342.0     379.0
+
+  Tempo total: 43m 56s
+  Desvio = desvio padrão entre repetições; CV = desvio/média (acima de 5% os
+  resultados são pouco estáveis). Nas latências, menor é melhor.
+
+Benchmark terminado em: 2026-12-01 14:33:57
