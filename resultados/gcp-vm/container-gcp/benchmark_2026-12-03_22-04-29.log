@@ -1,0 +1,1987 @@
+##### CPU 1 thread (sysbench) (1/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  1076.03
+
+General statistics:
+    total time:                          30.0004s
+    total number of events:              32283
+
+Latency (ms):
+         min:                                    0.92
+         avg:                                    0.93
+         max:                                    1.35
+         95th percentile:                        0.94
+         sum:                                29990.36
+
+Threads fairness:
+    events (avg/stddev):           32283.0000/0.00
+    execution time (avg/stddev):   29.9904/0.00
+
+##### CPU 1 thread (sysbench) (2/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  1075.76
+
+General statistics:
+    total time:                          30.0004s
+    total number of events:              32275
+
+Latency (ms):
+         min:                                    0.92
+         avg:                                    0.93
+         max:                                    1.78
+         95th percentile:                        0.94
+         sum:                                29990.56
+
+Threads fairness:
+    events (avg/stddev):           32275.0000/0.00
+    execution time (avg/stddev):   29.9906/0.00
+
+##### CPU 1 thread (sysbench) (3/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  1075.73
+
+General statistics:
+    total time:                          30.0004s
+    total number of events:              32274
+
+Latency (ms):
+         min:                                    0.92
+         avg:                                    0.93
+         max:                                    1.54
+         95th percentile:                        0.94
+         sum:                                29990.46
+
+Threads fairness:
+    events (avg/stddev):           32274.0000/0.00
+    execution time (avg/stddev):   29.9905/0.00
+
+##### CPU 1 thread (sysbench) (4/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  1075.93
+
+General statistics:
+    total time:                          30.0003s
+    total number of events:              32280
+
+Latency (ms):
+         min:                                    0.92
+         avg:                                    0.93
+         max:                                    2.14
+         95th percentile:                        0.94
+         sum:                                29990.62
+
+Threads fairness:
+    events (avg/stddev):           32280.0000/0.00
+    execution time (avg/stddev):   29.9906/0.00
+
+##### CPU 1 thread (sysbench) (5/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  1076.73
+
+General statistics:
+    total time:                          30.0004s
+    total number of events:              32304
+
+Latency (ms):
+         min:                                    0.92
+         avg:                                    0.93
+         max:                                    1.32
+         95th percentile:                        0.94
+         sum:                                29991.42
+
+Threads fairness:
+    events (avg/stddev):           32304.0000/0.00
+    execution time (avg/stddev):   29.9914/0.00
+
+##### CPU 1 thread (sysbench) (6/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  1076.10
+
+General statistics:
+    total time:                          30.0002s
+    total number of events:              32285
+
+Latency (ms):
+         min:                                    0.92
+         avg:                                    0.93
+         max:                                    1.73
+         95th percentile:                        0.94
+         sum:                                29990.36
+
+Threads fairness:
+    events (avg/stddev):           32285.0000/0.00
+    execution time (avg/stddev):   29.9904/0.00
+
+##### CPU 1 thread (sysbench) (7/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  1076.99
+
+General statistics:
+    total time:                          30.0005s
+    total number of events:              32312
+
+Latency (ms):
+         min:                                    0.92
+         avg:                                    0.93
+         max:                                    1.25
+         95th percentile:                        0.94
+         sum:                                29990.62
+
+Threads fairness:
+    events (avg/stddev):           32312.0000/0.00
+    execution time (avg/stddev):   29.9906/0.00
+
+##### CPU 1 thread (sysbench) (8/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  1076.16
+
+General statistics:
+    total time:                          30.0003s
+    total number of events:              32287
+
+Latency (ms):
+         min:                                    0.92
+         avg:                                    0.93
+         max:                                    1.59
+         95th percentile:                        0.94
+         sum:                                29991.09
+
+Threads fairness:
+    events (avg/stddev):           32287.0000/0.00
+    execution time (avg/stddev):   29.9911/0.00
+
+##### CPU 1 thread (sysbench) (9/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  1076.50
+
+General statistics:
+    total time:                          30.0003s
+    total number of events:              32297
+
+Latency (ms):
+         min:                                    0.92
+         avg:                                    0.93
+         max:                                    1.45
+         95th percentile:                        0.94
+         sum:                                29990.45
+
+Threads fairness:
+    events (avg/stddev):           32297.0000/0.00
+    execution time (avg/stddev):   29.9905/0.00
+
+##### CPU 1 thread (sysbench) (10/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  1075.73
+
+General statistics:
+    total time:                          30.0004s
+    total number of events:              32274
+
+Latency (ms):
+         min:                                    0.92
+         avg:                                    0.93
+         max:                                    1.70
+         95th percentile:                        0.94
+         sum:                                29990.09
+
+Threads fairness:
+    events (avg/stddev):           32274.0000/0.00
+    execution time (avg/stddev):   29.9901/0.00
+
+##### CPU 4 threads (sysbench) (1/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3341.73
+
+General statistics:
+    total time:                          30.0009s
+    total number of events:              100260
+
+Latency (ms):
+         min:                                    0.93
+         avg:                                    1.20
+         max:                                    8.15
+         95th percentile:                        1.21
+         sum:                               119950.26
+
+Threads fairness:
+    events (avg/stddev):           25065.0000/6.04
+    execution time (avg/stddev):   29.9876/0.00
+
+##### CPU 4 threads (sysbench) (2/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3338.29
+
+General statistics:
+    total time:                          30.0007s
+    total number of events:              100157
+
+Latency (ms):
+         min:                                    1.17
+         avg:                                    1.20
+         max:                                    7.38
+         95th percentile:                        1.21
+         sum:                               119945.61
+
+Threads fairness:
+    events (avg/stddev):           25039.2500/8.84
+    execution time (avg/stddev):   29.9864/0.00
+
+##### CPU 4 threads (sysbench) (3/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3339.42
+
+General statistics:
+    total time:                          30.0011s
+    total number of events:              100192
+
+Latency (ms):
+         min:                                    0.93
+         avg:                                    1.20
+         max:                                    8.77
+         95th percentile:                        1.21
+         sum:                               119951.44
+
+Threads fairness:
+    events (avg/stddev):           25048.0000/14.20
+    execution time (avg/stddev):   29.9879/0.00
+
+##### CPU 4 threads (sysbench) (4/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3339.30
+
+General statistics:
+    total time:                          30.0011s
+    total number of events:              100188
+
+Latency (ms):
+         min:                                    1.17
+         avg:                                    1.20
+         max:                                   14.13
+         95th percentile:                        1.21
+         sum:                               119949.34
+
+Threads fairness:
+    events (avg/stddev):           25047.0000/5.74
+    execution time (avg/stddev):   29.9873/0.00
+
+##### CPU 4 threads (sysbench) (5/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3341.96
+
+General statistics:
+    total time:                          30.0010s
+    total number of events:              100268
+
+Latency (ms):
+         min:                                    0.93
+         avg:                                    1.20
+         max:                                    8.25
+         95th percentile:                        1.21
+         sum:                               119951.33
+
+Threads fairness:
+    events (avg/stddev):           25067.0000/4.74
+    execution time (avg/stddev):   29.9878/0.00
+
+##### CPU 4 threads (sysbench) (6/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3341.18
+
+General statistics:
+    total time:                          30.0011s
+    total number of events:              100245
+
+Latency (ms):
+         min:                                    1.17
+         avg:                                    1.20
+         max:                                    7.23
+         95th percentile:                        1.21
+         sum:                               119947.73
+
+Threads fairness:
+    events (avg/stddev):           25061.2500/5.31
+    execution time (avg/stddev):   29.9869/0.00
+
+##### CPU 4 threads (sysbench) (7/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3342.73
+
+General statistics:
+    total time:                          30.0006s
+    total number of events:              100289
+
+Latency (ms):
+         min:                                    0.93
+         avg:                                    1.20
+         max:                                   11.22
+         95th percentile:                        1.21
+         sum:                               119950.65
+
+Threads fairness:
+    events (avg/stddev):           25072.2500/9.42
+    execution time (avg/stddev):   29.9877/0.00
+
+##### CPU 4 threads (sysbench) (8/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3341.14
+
+General statistics:
+    total time:                          30.0011s
+    total number of events:              100243
+
+Latency (ms):
+         min:                                    1.16
+         avg:                                    1.20
+         max:                                   10.23
+         95th percentile:                        1.21
+         sum:                               119950.45
+
+Threads fairness:
+    events (avg/stddev):           25060.7500/12.44
+    execution time (avg/stddev):   29.9876/0.00
+
+##### CPU 4 threads (sysbench) (9/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3340.77
+
+General statistics:
+    total time:                          30.0008s
+    total number of events:              100231
+
+Latency (ms):
+         min:                                    0.92
+         avg:                                    1.20
+         max:                                   10.24
+         95th percentile:                        1.21
+         sum:                               119946.76
+
+Threads fairness:
+    events (avg/stddev):           25057.7500/4.97
+    execution time (avg/stddev):   29.9867/0.00
+
+##### CPU 4 threads (sysbench) (10/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3339.18
+
+General statistics:
+    total time:                          30.0007s
+    total number of events:              100183
+
+Latency (ms):
+         min:                                    1.17
+         avg:                                    1.20
+         max:                                    6.99
+         95th percentile:                        1.21
+         sum:                               119948.45
+
+Threads fairness:
+    events (avg/stddev):           25045.7500/5.89
+    execution time (avg/stddev):   29.9871/0.00
+
+##### RAM (RAMspeed INTmem 8 GB) (1/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      22641.26 MB/s
+INTEGER   Scale:     22872.10 MB/s
+INTEGER   Add:       24521.94 MB/s
+INTEGER   Triad:     24597.78 MB/s
+---
+INTEGER   AVERAGE:   23658.27 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (2/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      23126.93 MB/s
+INTEGER   Scale:     22953.22 MB/s
+INTEGER   Add:       24505.94 MB/s
+INTEGER   Triad:     24518.57 MB/s
+---
+INTEGER   AVERAGE:   23776.16 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (3/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      23289.47 MB/s
+INTEGER   Scale:     23436.80 MB/s
+INTEGER   Add:       24441.97 MB/s
+INTEGER   Triad:     24331.97 MB/s
+---
+INTEGER   AVERAGE:   23875.05 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (4/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      22273.80 MB/s
+INTEGER   Scale:     23098.02 MB/s
+INTEGER   Add:       24727.12 MB/s
+INTEGER   Triad:     24318.49 MB/s
+---
+INTEGER   AVERAGE:   23604.36 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (5/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      23385.70 MB/s
+INTEGER   Scale:     23093.11 MB/s
+INTEGER   Add:       24354.11 MB/s
+INTEGER   Triad:     24352.17 MB/s
+---
+INTEGER   AVERAGE:   23796.27 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (6/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      23509.13 MB/s
+INTEGER   Scale:     23325.54 MB/s
+INTEGER   Add:       24315.96 MB/s
+INTEGER   Triad:     24370.25 MB/s
+---
+INTEGER   AVERAGE:   23880.22 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (7/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      23181.35 MB/s
+INTEGER   Scale:     23313.33 MB/s
+INTEGER   Add:       24247.92 MB/s
+INTEGER   Triad:     24243.60 MB/s
+---
+INTEGER   AVERAGE:   23746.55 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (8/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      23020.00 MB/s
+INTEGER   Scale:     22871.67 MB/s
+INTEGER   Add:       24295.03 MB/s
+INTEGER   Triad:     24270.76 MB/s
+---
+INTEGER   AVERAGE:   23614.37 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (9/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      23178.50 MB/s
+INTEGER   Scale:     23083.78 MB/s
+INTEGER   Add:       24329.99 MB/s
+INTEGER   Triad:     24267.89 MB/s
+---
+INTEGER   AVERAGE:   23715.04 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (10/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      23205.86 MB/s
+INTEGER   Scale:     22911.35 MB/s
+INTEGER   Add:       24373.15 MB/s
+INTEGER   Triad:     24244.13 MB/s
+---
+INTEGER   AVERAGE:   23683.62 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (STREAM 4 threads) (1/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 3347 microseconds.
+   (= 3347 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           22756.5     0.007061     0.007031     0.007098
+Scale:          26152.1     0.006154     0.006118     0.006204
+Add:            27124.9     0.008931     0.008848     0.008989
+Triad:          27100.1     0.008910     0.008856     0.008994
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (2/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 3390 microseconds.
+   (= 3390 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           22468.5     0.007221     0.007121     0.007308
+Scale:          25662.1     0.006310     0.006235     0.006432
+Add:            26723.1     0.009127     0.008981     0.009303
+Triad:          26755.8     0.009139     0.008970     0.009323
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (3/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 3612 microseconds.
+   (= 3612 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           22746.5     0.007089     0.007034     0.007180
+Scale:          26012.2     0.006208     0.006151     0.006349
+Add:            26885.1     0.008967     0.008927     0.009053
+Triad:          26896.6     0.009012     0.008923     0.009342
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (4/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 3422 microseconds.
+   (= 3422 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           22412.2     0.007194     0.007139     0.007233
+Scale:          25706.3     0.006303     0.006224     0.006395
+Add:            26616.4     0.009139     0.009017     0.009236
+Triad:          26717.4     0.009114     0.008983     0.009206
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (5/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 3563 microseconds.
+   (= 3563 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           22580.4     0.007135     0.007086     0.007207
+Scale:          25914.8     0.006266     0.006174     0.006386
+Add:            26800.7     0.009117     0.008955     0.009400
+Triad:          26848.6     0.009049     0.008939     0.009204
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (6/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 3401 microseconds.
+   (= 3401 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           22740.3     0.007128     0.007036     0.007356
+Scale:          25847.9     0.006298     0.006190     0.006400
+Add:            26942.0     0.009041     0.008908     0.009266
+Triad:          27048.4     0.009033     0.008873     0.009234
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (7/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 3383 microseconds.
+   (= 3383 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           22749.5     0.007112     0.007033     0.007202
+Scale:          25914.8     0.006226     0.006174     0.006294
+Add:            26839.3     0.009037     0.008942     0.009137
+Triad:          26939.1     0.009050     0.008909     0.009113
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (8/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 3337 microseconds.
+   (= 3337 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           22708.0     0.007093     0.007046     0.007155
+Scale:          25711.2     0.006312     0.006223     0.006384
+Add:            26566.5     0.009151     0.009034     0.009274
+Triad:          26333.0     0.009207     0.009114     0.009355
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (9/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 3416 microseconds.
+   (= 3416 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           22708.0     0.007118     0.007046     0.007194
+Scale:          25694.5     0.006267     0.006227     0.006296
+Add:            26669.3     0.009121     0.008999     0.009345
+Triad:          26800.7     0.009129     0.008955     0.009249
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (10/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 5670 microseconds.
+   (= 5670 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           22883.7     0.007049     0.006992     0.007108
+Scale:          26122.6     0.006227     0.006125     0.006312
+Add:            27238.7     0.008994     0.008811     0.009180
+Triad:          27216.6     0.009013     0.008818     0.009211
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### Disco (IOzone 1 GB bloco 4k) (1/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Thu Dec  3 22:15:48 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /opt/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     13495     13198     13201     13199                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (2/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Thu Dec  3 22:21:04 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /opt/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     13206     13203     13201     13199                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (3/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Thu Dec  3 22:26:21 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /opt/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     13209     13199     13204     13197                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (4/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Thu Dec  3 22:31:39 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /opt/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     13208     13199     13205     13198                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (5/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Thu Dec  3 22:36:57 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /opt/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     13210     13199     13199     13199                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (6/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Thu Dec  3 22:42:15 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /opt/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     13209     13197     13204     13198                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (7/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Thu Dec  3 22:47:33 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /opt/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     13209     13199     13198     13199                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (8/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Thu Dec  3 22:52:50 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /opt/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     13209     13199     13203     13198                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (9/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Thu Dec  3 22:58:08 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /opt/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     13207     13198     13204     13199                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (10/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Thu Dec  3 23:03:26 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /opt/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     13209     13198     13200     13199                                                                                  
+
+iozone test complete.
+##### Disco seq. escrita (fio 1M) (1/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;4738048;157687;153;30047;89;46475;186.624617;681.613197;6188;91739;51788.658825;1753.187011;1.000000%=51118;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=51642;80.000000%=51642;90.000000%=51642;95.000000%=52166;99.000000%=52166;99.500000%=52166;99.900000%=79167;99.950000%=85458;99.990000%=91750;0%=0;0%=0;0%=0;12708;91929;51975.199431;1619.614216;155959;159744;100.000000%;157698.400000;650.303846;1.577581%;1.461093%;4615;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.02%;0.04%;0.11%;99.98%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. escrita (fio 1M) (2/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;4738048;157687;153;30047;105;45892;188.246184;672.997221;5733;91483;51786.984421;1759.422011;1.000000%=51118;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=51642;80.000000%=51642;90.000000%=51642;95.000000%=52166;99.000000%=52166;99.500000%=52690;99.900000%=79167;99.950000%=85458;99.990000%=91750;0%=0;0%=0;0%=0;12321;91688;51975.212997;1623.659510;155959;159744;100.000000%;157708.933333;652.775453;1.674100%;1.384544%;4622;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.02%;0.04%;0.11%;99.98%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. escrita (fio 1M) (3/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;4738048;157687;153;30047;102;46280;204.609618;937.403227;5891;91486;51769.490611;2243.785840;1.000000%=51118;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=51642;80.000000%=51642;90.000000%=51642;95.000000%=52166;99.000000%=52166;99.500000%=52690;99.900000%=84410;99.950000%=89653;99.990000%=91750;0%=0;0%=0;0%=0;12268;91700;51974.048620;2040.857937;155959;159744;100.000000%;157709.100000;430.162315;1.677428%;1.540971%;4614;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.04%;0.06%;0.24%;99.81%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. escrita (fio 1M) (4/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;4736000;157593;153;30052;78;46348;179.094660;680.073174;5869;91524;51827.943031;1922.293935;1.000000%=51118;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=51642;80.000000%=51642;90.000000%=52166;95.000000%=52166;99.000000%=52166;99.500000%=53739;99.900000%=79167;99.950000%=85458;99.990000%=91750;0%=0;0%=0;0%=0;12404;91718;52006.934227;1799.496875;151855;159744;100.000000%;157601.050000;1129.757157;1.697115%;1.237896%;4615;0;37;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.02%;0.04%;0.15%;99.94%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. escrita (fio 1M) (5/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;4738048;157687;153;30047;89;46297;209.812637;1173.018582;5898;91584;51765.233458;2748.976684;1.000000%=51118;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=51642;80.000000%=51642;90.000000%=51642;95.000000%=52166;99.000000%=52166;99.500000%=58458;99.900000%=85458;99.950000%=91750;99.990000%=91750;0%=0;0%=0;0%=0;12406;91778;51974.990970;2488.851705;155959;158012;100.000000%;157698.650000;247.560424;1.600879%;1.514345%;4603;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.06%;0.13%;0.32%;99.63%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. escrita (fio 1M) (6/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;4739072;157695;153;30052;83;46258;168.311254;678.836396;5937;91632;51805.826924;1755.895430;1.000000%=51118;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=51642;80.000000%=51642;90.000000%=52166;95.000000%=52166;99.000000%=52166;99.500000%=52166;99.900000%=78118;99.950000%=85458;99.990000%=91750;0%=0;0%=0;0%=0;12353;91750;51974.054420;1621.065879;155648;159744;100.000000%;157703.416667;1034.651981;1.490799%;1.287811%;4618;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.02%;0.04%;0.13%;99.96%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. escrita (fio 1M) (7/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;4738048;157687;153;30047;102;45709;186.657126;670.358075;6322;91042;51787.827530;1742.383484;1.000000%=51118;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=51642;80.000000%=51642;90.000000%=51642;95.000000%=52166;99.000000%=52166;99.500000%=52166;99.900000%=78118;99.950000%=84410;99.990000%=90701;0%=0;0%=0;0%=0;12788;91235;51974.477163;1608.808815;155959;158012;100.000000%;157703.916667;250.842667;1.497704%;1.550955%;4616;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.02%;0.04%;0.09%;100.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. escrita (fio 1M) (8/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;4738048;157693;153;30046;90;46191;181.118704;677.710260;5752;91590;51792.123352;1761.028722;1.000000%=51118;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=51642;80.000000%=51642;90.000000%=52166;95.000000%=52166;99.000000%=52166;99.500000%=52690;99.900000%=79167;99.950000%=85458;99.990000%=91750;0%=0;0%=0;0%=0;12266;91748;51973.236450;1625.336651;155959;159744;100.000000%;157703.416667;886.648255;1.557664%;1.421202%;4615;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.02%;0.04%;0.13%;99.96%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. escrita (fio 1M) (9/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;4738048;157693;153;30046;79;46319;173.298964;679.721174;5753;91666;51800.369118;1766.888186;1.000000%=51118;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=51642;80.000000%=51642;90.000000%=52166;95.000000%=52166;99.000000%=52166;99.500000%=52690;99.900000%=79167;99.950000%=85458;99.990000%=91750;0%=0;0%=0;0%=0;12745;91840;51973.566874;1632.024380;155959;159744;100.000000%;157698.483333;549.871618;1.394575%;1.467798%;4616;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.02%;0.04%;0.24%;99.85%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. escrita (fio 1M) (10/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;4738048;157693;153;30046;90;42423;188.849519;622.136694;9565;90727;51785.115018;1606.321960;1.000000%=51118;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=51642;80.000000%=51642;90.000000%=51642;95.000000%=52166;99.000000%=52166;99.500000%=52166;99.900000%=78118;99.950000%=84410;99.990000%=90701;0%=0;0%=0;0%=0;16065;90938;51973.888523;1481.807625;155959;159744;100.000000%;157708.850000;739.360439;1.624230%;1.491097%;4616;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.02%;0.02%;0.15%;99.96%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. leitura (fio 1M) (1/10)
+3;fio-3.41;teste;0;0;4738048;157693;153;30046;42;116;63.245559;8.373401;48801;90926;51909.639183;939.140105;1.000000%=51642;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=52166;80.000000%=52166;90.000000%=52166;95.000000%=52166;99.000000%=52166;99.500000%=53215;99.900000%=64749;99.950000%=78118;99.990000%=90701;0%=0;0%=0;0%=0;48863;90972;51972.884235;938.717077;155959;159744;100.000000%;157713.866667;953.832936;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.193044%;1.188218%;4621;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.17%;99.98%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. leitura (fio 1M) (2/10)
+3;fio-3.41;teste;0;0;4739072;157695;153;30052;40;152;81.692016;15.268552;48647;90826;51891.426853;934.860279;1.000000%=51642;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=52166;80.000000%=52166;90.000000%=52166;95.000000%=52166;99.000000%=52166;99.500000%=52690;99.900000%=64749;99.950000%=78118;99.990000%=90701;0%=0;0%=0;0%=0;48711;90940;51973.102466;935.350322;155648;159744;100.000000%;157703.500000;898.770148;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.156401%;1.484144%;4622;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.04%;100.11%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. leitura (fio 1M) (3/10)
+3;fio-3.41;teste;0;0;4738048;157693;153;30046;43;411;72.239974;16.677671;50549;90909;51901.461395;928.528765;1.000000%=51642;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=52166;80.000000%=52166;90.000000%=52166;95.000000%=52166;99.000000%=52166;99.500000%=52690;99.900000%=64749;99.950000%=77070;99.990000%=90701;0%=0;0%=0;0%=0;50606;90968;51973.682784;927.950170;155959;159744;100.000000%;157708.516667;1014.300736;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.216342%;1.258113%;4621;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;100.15%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. leitura (fio 1M) (4/10)
+3;fio-3.41;teste;0;0;4738048;157693;153;30046;36;138;75.336281;14.923374;18923;97383;51897.797824;1622.847455;1.000000%=51642;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=52166;80.000000%=52166;90.000000%=52166;95.000000%=52166;99.000000%=52166;99.500000%=52690;99.900000%=78118;99.950000%=85458;99.990000%=96993;0%=0;0%=0;0%=0;19002;97447;51973.154836;1622.882347;155648;159744;100.000000%;157703.500000;1111.002777;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.186387%;1.341321%;4619;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.02%;0.15%;99.98%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. leitura (fio 1M) (5/10)
+3;fio-3.41;teste;0;0;4738048;157693;153;30046;41;169;76.952196;16.529812;50923;90857;51896.708422;927.653086;1.000000%=51642;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=52166;80.000000%=52166;90.000000%=52166;95.000000%=52166;99.000000%=52166;99.500000%=52166;99.900000%=64225;99.950000%=78118;99.990000%=90701;0%=0;0%=0;0%=0;50977;90909;51973.672582;926.545341;155959;159744;100.000000%;157698.150000;885.722243;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.179730%;1.354635%;4621;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;100.15%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. leitura (fio 1M) (6/10)
+3;fio-3.41;teste;0;0;4739072;157695;153;30052;40;139;72.035968;14.901850;45297;90904;51901.681063;938.805989;1.000000%=51642;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=52166;80.000000%=52166;90.000000%=52166;95.000000%=52166;99.000000%=52166;99.500000%=52166;99.900000%=64749;99.950000%=78118;99.990000%=90701;0%=0;0%=0;0%=0;45398;90947;51973.701336;937.816469;155648;159744;100.000000%;157698.316667;828.016406;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.123124%;1.337726%;4623;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.02%;100.13%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. leitura (fio 1M) (7/10)
+3;fio-3.41;teste;0;0;4738048;157693;153;30046;42;175;81.204665;15.848941;50748;90529;51892.114201;925.237222;1.000000%=51118;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=52166;80.000000%=52166;90.000000%=52166;95.000000%=52166;99.000000%=52166;99.500000%=52690;99.900000%=64749;99.950000%=77070;99.990000%=90701;0%=0;0%=0;0%=0;50827;90595;51973.323635;924.499659;155959;159744;100.000000%;157709.016667;552.790839;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.173074%;1.464470%;4621;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;100.15%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. leitura (fio 1M) (8/10)
+3;fio-3.41;teste;0;0;4738048;157693;153;30046;48;167;90.081100;13.576099;50808;90778;51883.226357;929.859763;1.000000%=51642;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=52166;80.000000%=52166;90.000000%=52166;95.000000%=52166;99.000000%=52166;99.500000%=52690;99.900000%=64749;99.950000%=78118;99.990000%=90701;0%=0;0%=0;0%=0;50912;90941;51973.308424;930.828481;155959;159744;100.000000%;157708.600000;953.030940;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.186387%;1.577634%;4623;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;100.15%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. leitura (fio 1M) (9/10)
+3;fio-3.41;teste;0;0;4738048;157693;153;30046;38;129;66.192385;11.206227;45637;90818;51907.059410;934.207299;1.000000%=51642;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=52166;80.000000%=52166;90.000000%=52166;95.000000%=52166;99.000000%=52166;99.500000%=52166;99.900000%=64749;99.950000%=77070;99.990000%=90701;0%=0;0%=0;0%=0;45709;90901;51973.268523;934.445080;155959;159744;100.000000%;157703.666667;651.562468;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.196372%;1.194874%;4621;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.02%;100.13%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco seq. leitura (fio 1M) (10/10)
+3;fio-3.41;teste;0;0;4738048;157693;153;30046;46;177;78.095670;17.676944;51061;90640;51894.172881;934.565694;1.000000%=51642;5.000000%=51642;10.000000%=51642;20.000000%=51642;30.000000%=51642;40.000000%=51642;50.000000%=51642;60.000000%=51642;70.000000%=52166;80.000000%=52166;90.000000%=52166;95.000000%=52166;99.000000%=52166;99.500000%=52166;99.900000%=65273;99.950000%=78118;99.990000%=90701;0%=0;0%=0;0%=0;51134;90705;51972.296998;933.901174;155648;159744;100.000000%;157708.683333;1035.417569;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.229656%;1.434515%;4621;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;100.15%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. escrita (fio 4k) (1/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;395992;13194;3297;30011;2;9998;12.662418;32.263361;326;19984;9687.576251;353.164455;1.000000%=8847;5.000000%=9371;10.000000%=9502;20.000000%=9502;30.000000%=9633;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9764;90.000000%=9895;95.000000%=10027;99.000000%=10551;99.500000%=10682;99.900000%=12517;99.950000%=15138;99.990000%=18481;0%=0;0%=0;0%=0;336;19999;9700.238345;351.525910;12976;13218;100.000000%;13197.833333;30.222433;1.442852%;5.228257%;84867;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;0.01%;0.01%;0.01%;0.02%;94.66%;5.34%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. escrita (fio 4k) (2/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;396052;13197;3298;30010;2;9796;12.827090;31.638592;416;19427;9685.805379;277.007493;1.000000%=9109;5.000000%=9371;10.000000%=9502;20.000000%=9502;30.000000%=9633;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9764;90.000000%=9895;95.000000%=10027;99.000000%=10289;99.500000%=10551;99.900000%=11206;99.950000%=12910;99.990000%=17956;0%=0;0%=0;0%=0;437;19436;9698.632664;274.625131;13120;13210;100.000000%;13199.933333;12.492529;1.476224%;5.295078%;83586;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;0.00%;0.01%;0.01%;0.01%;95.82%;4.20%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. escrita (fio 4k) (3/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;396076;13198;3298;30010;3;9695;13.090919;31.441846;372;19684;9684.851449;267.266873;1.000000%=9240;5.000000%=9371;10.000000%=9502;20.000000%=9502;30.000000%=9633;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9764;90.000000%=9895;95.000000%=10027;99.000000%=10158;99.500000%=10420;99.900000%=11075;99.950000%=12779;99.990000%=17956;0%=0;0%=0;0%=0;468;19695;9697.941574;264.559679;13168;13216;100.000000%;13201.433333;7.291431;1.402912%;5.584991%;81513;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;0.01%;0.01%;0.01%;0.01%;95.88%;4.13%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. escrita (fio 4k) (4/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;396104;13199;3298;30010;3;9971;12.956187;32.187712;311;19076;9684.488159;310.924101;1.000000%=8847;5.000000%=9371;10.000000%=9502;20.000000%=9502;30.000000%=9633;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9764;90.000000%=9895;95.000000%=10027;99.000000%=10551;99.500000%=10682;99.900000%=10944;99.950000%=13697;99.990000%=17694;0%=0;0%=0;0%=0;348;19088;9697.443779;308.937008;13176;13210;100.000000%;13201.966667;6.488495;1.439568%;5.395048%;85535;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;0.00%;0.00%;0.01%;0.02%;94.97%;5.03%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. escrita (fio 4k) (5/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;396096;13198;3298;30011;3;9855;11.590886;31.758306;285;19849;9686.229665;283.720819;1.000000%=8978;5.000000%=9371;10.000000%=9502;20.000000%=9502;30.000000%=9633;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9764;90.000000%=9895;95.000000%=10027;99.000000%=10420;99.500000%=10682;99.900000%=10944;99.950000%=12124;99.990000%=17956;0%=0;0%=0;0%=0;339;19858;9697.820450;281.598782;13176;13232;100.000000%;13202.133333;9.643592;1.292902%;4.781739%;85629;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;0.01%;0.01%;0.00%;0.01%;95.45%;4.57%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. escrita (fio 4k) (6/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;396104;13198;3298;30011;2;9875;12.855204;31.860170;345;19354;9684.586034;299.963406;1.000000%=8847;5.000000%=9371;10.000000%=9502;20.000000%=9502;30.000000%=9633;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9764;90.000000%=9895;95.000000%=10027;99.000000%=10551;99.500000%=10682;99.900000%=10944;99.950000%=12910;99.990000%=17432;0%=0;0%=0;0%=0;364;19364;9697.441095;298.082103;13176;13232;100.000000%;13201.800000;8.418704;1.412862%;5.361546%;85768;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;0.01%;0.00%;0.01%;0.01%;94.90%;5.12%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. escrita (fio 4k) (7/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;396088;13198;3298;30011;2;9864;12.782645;31.832369;417;19447;9685.125557;288.475769;1.000000%=8847;5.000000%=9371;10.000000%=9502;20.000000%=9502;30.000000%=9633;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9764;90.000000%=9895;95.000000%=10027;99.000000%=10551;99.500000%=10682;99.900000%=10944;99.950000%=12124;99.990000%=17956;0%=0;0%=0;0%=0;430;19458;9697.907916;286.390936;13168;13226;100.000000%;13202.000000;9.531393;1.412862%;5.361546%;85312;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;0.01%;0.01%;0.01%;0.01%;95.16%;4.87%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. escrita (fio 4k) (8/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;396112;13199;3298;30010;3;9865;13.140395;31.883335;388;19291;9684.237349;288.646090;1.000000%=8978;5.000000%=9371;10.000000%=9502;20.000000%=9502;30.000000%=9633;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9764;90.000000%=9895;95.000000%=10027;99.000000%=10420;99.500000%=10682;99.900000%=10944;99.950000%=13041;99.990000%=17956;0%=0;0%=0;0%=0;461;19295;9697.377978;286.460669;13176;13226;100.000000%;13202.800000;7.338776;1.616182%;5.371722%;85146;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;0.01%;0.01%;0.01%;0.01%;95.35%;4.67%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. escrita (fio 4k) (9/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;396100;13198;3298;30010;3;9687;13.307102;31.396478;357;19134;9684.088866;284.318934;1.000000%=8978;5.000000%=9371;10.000000%=9502;20.000000%=9502;30.000000%=9633;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9764;90.000000%=9895;95.000000%=10027;99.000000%=10420;99.500000%=10682;99.900000%=10944;99.950000%=12910;99.990000%=17956;0%=0;0%=0;0%=0;415;19144;9697.396235;282.023405;13184;13216;100.000000%;13201.966667;6.100755;1.526209%;5.531674%;84526;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;0.01%;0.01%;0.00%;0.01%;95.49%;4.52%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. escrita (fio 4k) (10/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;396100;13198;3298;30010;3;9961;13.572423;32.183478;331;19180;9683.643749;279.725645;1.000000%=8978;5.000000%=9371;10.000000%=9502;20.000000%=9502;30.000000%=9633;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9764;90.000000%=9895;95.000000%=10027;99.000000%=10420;99.500000%=10682;99.900000%=10813;99.950000%=11993;99.990000%=17956;0%=0;0%=0;0%=0;384;19189;9697.215803;277.464262;13184;13218;100.000000%;13202.533333;6.026683;1.569529%;5.708288%;85145;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;0.01%;0.01%;0.00%;0.01%;95.45%;4.57%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. leitura (fio 4k) (1/10)
+3;fio-3.41;teste;0;0;396104;13198;3298;30011;2;81;11.017313;5.180339;3159;18853;9686.569151;383.960147;1.000000%=8716;5.000000%=9109;10.000000%=9240;20.000000%=9502;30.000000%=9502;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9895;90.000000%=10027;95.000000%=10289;99.000000%=10682;99.500000%=10813;99.900000%=11730;99.950000%=12386;99.990000%=16318;0%=0;0%=0;0%=0;3198;18863;9697.586000;383.580262;13178;13224;100.000000%;13202.266667;8.473021;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;1.122959%;5.094968%;86685;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;86.65%;13.38%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. leitura (fio 4k) (2/10)
+3;fio-3.41;teste;0;0;396076;13198;3298;30010;2;85;10.225484;4.863502;8095;19053;9688.220292;383.394063;1.000000%=8716;5.000000%=8978;10.000000%=9240;20.000000%=9502;30.000000%=9502;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9895;90.000000%=10158;95.000000%=10420;99.000000%=10682;99.500000%=10813;99.900000%=10944;99.950000%=11599;99.990000%=16449;0%=0;0%=0;0%=0;8111;19063;9698.445401;383.062686;13152;13232;100.000000%;13201.766667;13.055769;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;1.129661%;4.588623%;86974;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;86.03%;14.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. leitura (fio 4k) (3/10)
+3;fio-3.41;teste;0;0;396016;13196;3298;30010;2;61;11.640188;5.339396;2354;19587;9687.768993;361.543905;1.000000%=8716;5.000000%=9109;10.000000%=9371;20.000000%=9502;30.000000%=9502;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9895;90.000000%=10027;95.000000%=10289;99.000000%=10682;99.500000%=10813;99.900000%=11337;99.950000%=12779;99.990000%=16711;0%=0;0%=0;0%=0;2387;19597;9699.408096;361.110171;13026;13224;100.000000%;13199.600000;24.007908;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;1.432903%;5.261755%;87662;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;88.94%;11.08%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. leitura (fio 4k) (4/10)
+3;fio-3.41;teste;0;0;396116;13199;3298;30010;2;70;11.941812;5.616967;1694;18982;9685.394451;360.824922;1.000000%=8716;5.000000%=9109;10.000000%=9371;20.000000%=9502;30.000000%=9502;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9895;90.000000%=10027;95.000000%=10289;99.000000%=10682;99.500000%=10682;99.900000%=10944;99.950000%=11993;99.990000%=16908;0%=0;0%=0;0%=0;1723;18989;9697.336982;360.392276;13160;13232;100.000000%;13202.066667;12.117877;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;1.529541%;5.211770%;87275;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;0.01%;88.44%;11.59%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. leitura (fio 4k) (5/10)
+3;fio-3.41;teste;0;0;396096;13198;3298;30010;2;100;11.655017;5.568114;8058;18973;9685.803357;378.589149;1.000000%=8716;5.000000%=8978;10.000000%=9240;20.000000%=9502;30.000000%=9502;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9895;90.000000%=10158;95.000000%=10420;99.000000%=10682;99.500000%=10813;99.900000%=10944;99.950000%=11206;99.990000%=16580;0%=0;0%=0;0%=0;8066;18982;9697.458108;378.169945;13160;13232;100.000000%;13202.266667;12.462645;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;1.346263%;5.298410%;86442;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;86.19%;13.84%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. leitura (fio 4k) (6/10)
+3;fio-3.41;teste;0;0;396084;13198;3298;30010;2;95;11.078926;5.594206;236;19343;9686.762253;464.742316;1.000000%=8716;5.000000%=8847;10.000000%=9109;20.000000%=9371;30.000000%=9502;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9895;80.000000%=10027;90.000000%=10289;95.000000%=10551;99.000000%=10682;99.500000%=10813;99.900000%=11206;99.950000%=13565;99.990000%=17956;0%=0;0%=0;0%=0;271;19350;9697.840946;464.409561;13144;13224;100.000000%;13201.566667;14.113783;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;1.139658%;5.161785%;83188;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;0.01%;0.00%;0.00%;0.01%;0.01%;81.99%;18.03%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. leitura (fio 4k) (7/10)
+3;fio-3.41;teste;0;0;396112;13199;3298;30010;2;146;10.563442;5.075381;7796;19124;9686.999762;403.934648;1.000000%=8716;5.000000%=8978;10.000000%=9240;20.000000%=9371;30.000000%=9502;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9895;90.000000%=10158;95.000000%=10420;99.000000%=10682;99.500000%=10813;99.900000%=10944;99.950000%=11206;99.990000%=16318;0%=0;0%=0;0%=0;7810;19134;9697.563379;403.589408;13176;13226;100.000000%;13202.500000;10.802542;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;1.466227%;4.551968%;85678;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;84.37%;15.66%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. leitura (fio 4k) (8/10)
+3;fio-3.41;teste;0;0;396000;13195;3297;30011;2;85;10.092842;5.123890;3393;18989;9690.296929;447.105158;1.000000%=8716;5.000000%=8847;10.000000%=9109;20.000000%=9371;30.000000%=9502;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9895;80.000000%=10027;90.000000%=10289;95.000000%=10551;99.000000%=10682;99.500000%=10813;99.900000%=11206;99.950000%=11862;99.990000%=16580;0%=0;0%=0;0%=0;3454;19000;9700.391111;446.778684;13016;13234;100.000000%;13199.366667;26.972658;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;1.186271%;4.498500%;83620;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;81.76%;18.26%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. leitura (fio 4k) (9/10)
+3;fio-3.41;teste;0;0;396100;13198;3298;30010;2;77;11.485610;5.864916;7975;19091;9686.328069;420.855534;1.000000%=8716;5.000000%=8978;10.000000%=9109;20.000000%=9371;30.000000%=9502;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9895;90.000000%=10158;95.000000%=10420;99.000000%=10682;99.500000%=10813;99.900000%=10944;99.950000%=11206;99.990000%=16318;0%=0;0%=0;0%=0;7993;19108;9697.813330;420.497834;13168;13232;100.000000%;13202.833333;11.434658;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;1.276284%;5.215102%;83797;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;83.37%;16.67%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Disco aleat. leitura (fio 4k) (10/10)
+3;fio-3.41;teste;0;0;396100;13198;3298;30011;2;116;11.764241;5.476418;8218;19276;9685.998735;372.690136;1.000000%=8716;5.000000%=9109;10.000000%=9240;20.000000%=9502;30.000000%=9502;40.000000%=9633;50.000000%=9633;60.000000%=9764;70.000000%=9764;80.000000%=9895;90.000000%=10027;95.000000%=10420;99.000000%=10682;99.500000%=10813;99.900000%=10944;99.950000%=11075;99.990000%=16711;0%=0;0%=0;0%=0;8230;19292;9697.763446;372.256428;13170;13232;100.000000%;13202.300000;12.908150;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;1.426191%;5.261579%;85681;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;86.36%;13.67%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%
+##### Rede cliente->servidor (iperf3) (1/10)
+Connecting to host 10.204.0.3, port 5201
+[  5] local 172.17.0.2 port 55484 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate         Retr  Cwnd
+[  5]   0.00-1.00   sec  1.01 GBytes  8693 Mbits/sec  10809    902 KBytes       (omitted)
+[  5]   1.00-2.00   sec  1.15 GBytes  9891 Mbits/sec    0   1.56 MBytes       (omitted)
+[  5]   0.00-1.00   sec  1.10 GBytes  9445 Mbits/sec  21266    272 KBytes       
+[  5]   1.00-2.00   sec  1.12 GBytes  9618 Mbits/sec  18591    282 KBytes       
+[  5]   2.00-3.00   sec  1.12 GBytes  9581 Mbits/sec  21010    371 KBytes       
+[  5]   3.00-4.00   sec  1.11 GBytes  9568 Mbits/sec  22262    360 KBytes       
+[  5]   4.00-5.00   sec  1.11 GBytes  9508 Mbits/sec  27311    322 KBytes       
+[  5]   5.00-6.00   sec  1.11 GBytes  9510 Mbits/sec  28715    360 KBytes       
+[  5]   6.00-7.00   sec  1.10 GBytes  9444 Mbits/sec  30531    619 KBytes       
+[  5]   7.00-8.00   sec  1.11 GBytes  9544 Mbits/sec  27592    278 KBytes       
+[  5]   8.00-9.00   sec  1.10 GBytes  9461 Mbits/sec  32178    268 KBytes       
+[  5]   9.00-10.00  sec  1.11 GBytes  9546 Mbits/sec  25474    323 KBytes       
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  11.1 GBytes  9526 Mbits/sec  254930            sender
+[  5]   0.00-10.00  sec  11.1 GBytes  9526 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede cliente->servidor (iperf3) (2/10)
+Connecting to host 10.204.0.3, port 5201
+[  5] local 172.17.0.2 port 46230 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate         Retr  Cwnd
+[  5]   0.00-1.00   sec  1.12 GBytes  9585 Mbits/sec  18638    833 KBytes       (omitted)
+[  5]   1.00-2.00   sec  1.11 GBytes  9531 Mbits/sec  20286    155 KBytes       (omitted)
+[  5]   0.00-1.00   sec  1.11 GBytes  9506 Mbits/sec  27455    258 KBytes       
+[  5]   1.00-2.00   sec  1.11 GBytes  9527 Mbits/sec  27219    257 KBytes       
+[  5]   2.00-3.00   sec  1.11 GBytes  9500 Mbits/sec  27548    323 KBytes       
+[  5]   3.00-4.00   sec  1.10 GBytes  9429 Mbits/sec  34898    314 KBytes       
+[  5]   4.00-5.00   sec  1.10 GBytes  9452 Mbits/sec  33194    556 KBytes       
+[  5]   5.00-6.00   sec  1.10 GBytes  9490 Mbits/sec  29376    370 KBytes       
+[  5]   6.00-7.00   sec  1.09 GBytes  9401 Mbits/sec  36879    242 KBytes       
+[  5]   7.00-8.00   sec  1.10 GBytes  9434 Mbits/sec  23012    224 KBytes       
+[  5]   8.00-9.00   sec  1.08 GBytes  9235 Mbits/sec  32047    186 KBytes       
+[  5]   9.00-10.00  sec  1.14 GBytes  9789 Mbits/sec  4926    976 KBytes       
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  11.0 GBytes  9476 Mbits/sec  276554            sender
+[  5]   0.00-10.00  sec  11.0 GBytes  9477 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede cliente->servidor (iperf3) (3/10)
+Connecting to host 10.204.0.3, port 5201
+[  5] local 172.17.0.2 port 36708 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate         Retr  Cwnd
+[  5]   0.00-1.00   sec  1.14 GBytes  9821 Mbits/sec    1   4.10 MBytes       (omitted)
+[  5]   1.00-2.00   sec  1.15 GBytes  9886 Mbits/sec    0   4.10 MBytes       (omitted)
+[  5]   0.00-1.00   sec  1.15 GBytes  9885 Mbits/sec    0   4.10 MBytes       
+[  5]   1.00-2.00   sec  1.15 GBytes  9876 Mbits/sec    0   4.10 MBytes       
+[  5]   2.00-3.00   sec  1.15 GBytes  9873 Mbits/sec    0   4.10 MBytes       
+[  5]   3.00-4.00   sec  1.15 GBytes  9875 Mbits/sec    0   4.10 MBytes       
+[  5]   4.00-5.00   sec  1.15 GBytes  9872 Mbits/sec    0   4.10 MBytes       
+[  5]   5.00-6.00   sec  1.15 GBytes  9880 Mbits/sec    0   4.10 MBytes       
+[  5]   6.00-7.00   sec  1.11 GBytes  9528 Mbits/sec    0   4.10 MBytes       
+[  5]   7.00-8.00   sec  1.12 GBytes  9585 Mbits/sec   49   4.10 MBytes       
+[  5]   8.00-9.00   sec  1.12 GBytes  9625 Mbits/sec    0   4.10 MBytes       
+[  5]   9.00-10.00  sec  1.15 GBytes  9878 Mbits/sec    1   4.10 MBytes       
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  11.4 GBytes  9795 Mbits/sec   50            sender
+[  5]   0.00-10.00  sec  11.4 GBytes  9794 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede cliente->servidor (iperf3) (4/10)
+Connecting to host 10.204.0.3, port 5201
+[  5] local 172.17.0.2 port 59938 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate         Retr  Cwnd
+[  5]   0.00-1.00   sec  1.16 GBytes  9971 Mbits/sec  2783    997 KBytes       (omitted)
+[  5]   1.00-1.00   sec  1.15 GBytes  4920 Mbits/sec  4305    883 KBytes       
+[  5]   1.00-2.00   sec  1.12 GBytes  9659 Mbits/sec  11451    265 KBytes       
+[  5]   2.00-3.00   sec  1.10 GBytes  9472 Mbits/sec  34407    421 KBytes       
+[  5]   3.00-4.00   sec  1.11 GBytes  9543 Mbits/sec  23917    258 KBytes       
+[  5]   4.00-5.00   sec   901 MBytes  7563 Mbits/sec  21773    267 KBytes       
+[  5]   5.00-6.00   sec  1.10 GBytes  9434 Mbits/sec  35241    302 KBytes       
+[  5]   6.00-7.00   sec  1.11 GBytes  9559 Mbits/sec  23760    271 KBytes       
+[  5]   7.00-8.00   sec  1.11 GBytes  9507 Mbits/sec  26746    232 KBytes       
+[  5]   8.00-9.00   sec  1.10 GBytes  9461 Mbits/sec  30946    370 KBytes       
+[  5]   9.00-10.00  sec  1.11 GBytes  9527 Mbits/sec  25509    246 KBytes       
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  10.9 GBytes  9357 Mbits/sec  238055            sender
+[  5]   0.00-10.00  sec  10.9 GBytes  9358 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede cliente->servidor (iperf3) (5/10)
+Connecting to host 10.204.0.3, port 5201
+[  5] local 172.17.0.2 port 48142 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate         Retr  Cwnd
+[  5]   0.00-1.00   sec  1.08 GBytes  9254 Mbits/sec  28333    227 KBytes       (omitted)
+[  5]   1.00-1.00   sec  1.13 GBytes  4832 Mbits/sec  13332    979 KBytes       
+[  5]   1.00-2.00   sec  1.14 GBytes  9747 Mbits/sec  10376    375 KBytes       
+[  5]   2.00-3.00   sec  1.10 GBytes  9477 Mbits/sec  32458    547 KBytes       
+[  5]   3.00-4.00   sec  1.10 GBytes  9461 Mbits/sec  29736    227 KBytes       
+[  5]   4.00-5.00   sec  1.12 GBytes  9602 Mbits/sec  21749    226 KBytes       
+[  5]   5.00-6.00   sec  1.11 GBytes  9531 Mbits/sec  25967    231 KBytes       
+[  5]   6.00-7.00   sec  1.11 GBytes  9567 Mbits/sec  22174    226 KBytes       
+[  5]   7.00-8.00   sec  1.11 GBytes  9531 Mbits/sec  24525    474 KBytes       
+[  5]   8.00-9.00   sec  1.15 GBytes  9884 Mbits/sec    0   1.33 MBytes       
+[  5]   9.00-10.00  sec  1.10 GBytes  9407 Mbits/sec  31045    382 KBytes       
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  11.2 GBytes  9589 Mbits/sec  211362            sender
+[  5]   0.00-10.00  sec  11.2 GBytes  9589 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede cliente->servidor (iperf3) (6/10)
+Connecting to host 10.204.0.3, port 5201
+[  5] local 172.17.0.2 port 55986 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate         Retr  Cwnd
+[  5]   0.00-1.00   sec  1.12 GBytes  9640 Mbits/sec  17714   1.11 MBytes       (omitted)
+[  5]   1.00-2.00   sec  1.14 GBytes  9821 Mbits/sec  5863   1.05 MBytes       (omitted)
+[  5]   0.00-1.00   sec  1.13 GBytes  9702 Mbits/sec  6767    956 KBytes       
+[  5]   1.00-2.00   sec  1.11 GBytes  9552 Mbits/sec  19351    278 KBytes       
+[  5]   2.00-3.00   sec  1.12 GBytes  9633 Mbits/sec  16489    752 KBytes       
+[  5]   3.00-4.00   sec  1.13 GBytes  9747 Mbits/sec  9251    441 KBytes       
+[  5]   4.00-5.00   sec  1.11 GBytes  9528 Mbits/sec  26322    384 KBytes       
+[  5]   5.00-6.00   sec  1.10 GBytes  9409 Mbits/sec  37671    422 KBytes       
+[  5]   6.00-7.00   sec  1.11 GBytes  9498 Mbits/sec  29465    456 KBytes       
+[  5]   7.00-8.00   sec  1.11 GBytes  9553 Mbits/sec  23169    184 KBytes       
+[  5]   8.00-9.00   sec  1.10 GBytes  9487 Mbits/sec  31862    330 KBytes       
+[  5]   9.00-10.00  sec  1.13 GBytes  9683 Mbits/sec  13158    712 KBytes       
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  11.2 GBytes  9580 Mbits/sec  213505            sender
+[  5]   0.00-10.00  sec  11.2 GBytes  9580 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede cliente->servidor (iperf3) (7/10)
+Connecting to host 10.204.0.3, port 5201
+[  5] local 172.17.0.2 port 36790 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate         Retr  Cwnd
+[  5]   0.00-1.00   sec  1.10 GBytes  9437 Mbits/sec  30009    235 KBytes       (omitted)
+[  5]   1.00-2.00   sec  1.10 GBytes  9468 Mbits/sec  33475    316 KBytes       (omitted)
+[  5]   0.00-1.00   sec  1.11 GBytes  9516 Mbits/sec  26565    421 KBytes       
+[  5]   1.00-2.00   sec   489 MBytes  4099 Mbits/sec  10724    199 KBytes       
+[  5]   2.00-3.00   sec   274 MBytes  2303 Mbits/sec  6418    529 KBytes       
+[  5]   3.00-4.00   sec   238 MBytes  2000 Mbits/sec  2638    370 KBytes       
+[  5]   4.00-5.00   sec   273 MBytes  2293 Mbits/sec  3482    370 KBytes       
+[  5]   5.00-6.00   sec   253 MBytes  2124 Mbits/sec  2804    263 KBytes       
+[  5]   6.00-7.00   sec   235 MBytes  1972 Mbits/sec  805    362 KBytes       
+[  5]   7.00-8.00   sec   257 MBytes  2158 Mbits/sec  2756    367 KBytes       
+[  5]   8.00-9.00   sec   241 MBytes  2025 Mbits/sec  2925    367 KBytes       
+[  5]   9.00-10.00  sec   253 MBytes  2119 Mbits/sec  2198    367 KBytes       
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  3.57 GBytes  3063 Mbits/sec  61315            sender
+[  5]   0.00-10.00  sec  3.57 GBytes  3062 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede cliente->servidor (iperf3) (8/10)
+Connecting to host 10.204.0.3, port 5201
+[  5] local 172.17.0.2 port 49786 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate         Retr  Cwnd
+[  5]   0.00-1.00   sec   231 MBytes  1937 Mbits/sec  2287    336 KBytes       (omitted)
+[  5]   1.00-2.00   sec   226 MBytes  1896 Mbits/sec  764    358 KBytes       (omitted)
+[  5]   0.00-1.00   sec   231 MBytes  1933 Mbits/sec  1765    381 KBytes       
+[  5]   1.00-2.00   sec   230 MBytes  1929 Mbits/sec  1552    395 KBytes       
+[  5]   2.00-3.00   sec   234 MBytes  1959 Mbits/sec  2180    395 KBytes       
+[  5]   3.00-4.00   sec   244 MBytes  2048 Mbits/sec  607    591 KBytes       
+[  5]   4.00-5.00   sec   216 MBytes  1809 Mbits/sec    0    839 KBytes       
+[  5]   5.00-6.00   sec   256 MBytes  2147 Mbits/sec    0   1.01 MBytes       
+[  5]   6.00-7.00   sec   228 MBytes  1913 Mbits/sec    0   1.16 MBytes       
+[  5]   7.00-8.00   sec   233 MBytes  1956 Mbits/sec    0   1.29 MBytes       
+[  5]   8.00-9.00   sec   228 MBytes  1916 Mbits/sec    0   1.42 MBytes       
+[  5]   9.00-10.00  sec   250 MBytes  2102 Mbits/sec  4961   1.44 MBytes       
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  2.30 GBytes  1975 Mbits/sec  11065            sender
+[  5]   0.00-10.00  sec  2.30 GBytes  1974 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede cliente->servidor (iperf3) (9/10)
+Connecting to host 10.204.0.3, port 5201
+[  5] local 172.17.0.2 port 53170 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate         Retr  Cwnd
+[  5]   0.00-1.00   sec   256 MBytes  2145 Mbits/sec  6459    421 KBytes       (omitted)
+[  5]   1.00-2.00   sec   224 MBytes  1876 Mbits/sec  3731    422 KBytes       (omitted)
+[  5]   0.00-1.00   sec   261 MBytes  2185 Mbits/sec  4648    367 KBytes       
+[  5]   1.00-2.00   sec   257 MBytes  2157 Mbits/sec  1910    264 KBytes       
+[  5]   2.00-3.00   sec   234 MBytes  1962 Mbits/sec  1109    270 KBytes       
+[  5]   3.00-4.00   sec   264 MBytes  2210 Mbits/sec  1840    276 KBytes       
+[  5]   4.00-5.00   sec   232 MBytes  1946 Mbits/sec  1346    278 KBytes       
+[  5]   5.00-6.00   sec   239 MBytes  2004 Mbits/sec  790    305 KBytes       
+[  5]   6.00-7.00   sec   263 MBytes  2205 Mbits/sec  2449    322 KBytes       
+[  5]   7.00-8.00   sec   310 MBytes  2600 Mbits/sec  2210    257 KBytes       
+[  5]   8.00-9.00   sec   251 MBytes  2106 Mbits/sec  2421    385 KBytes       
+[  5]   9.00-10.00  sec   247 MBytes  2071 Mbits/sec  2929    385 KBytes       
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  2.50 GBytes  2145 Mbits/sec  21652            sender
+[  5]   0.00-10.00  sec  2.50 GBytes  2145 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede cliente->servidor (iperf3) (10/10)
+Connecting to host 10.204.0.3, port 5201
+[  5] local 172.17.0.2 port 50346 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate         Retr  Cwnd
+[  5]   0.00-1.00   sec   257 MBytes  2153 Mbits/sec  4501    367 KBytes       (omitted)
+[  5]   1.00-2.00   sec   239 MBytes  2007 Mbits/sec  3226    367 KBytes       (omitted)
+[  5]   0.00-1.00   sec   268 MBytes  2247 Mbits/sec  3203    260 KBytes       
+[  5]   1.00-2.00   sec   265 MBytes  2224 Mbits/sec  2464    374 KBytes       
+[  5]   2.00-3.00   sec   277 MBytes  2321 Mbits/sec  4152    300 KBytes       
+[  5]   3.00-4.00   sec   270 MBytes  2263 Mbits/sec  2302    336 KBytes       
+[  5]   4.00-5.00   sec   251 MBytes  2102 Mbits/sec  2308    336 KBytes       
+[  5]   5.00-6.00   sec   278 MBytes  2335 Mbits/sec  3121    399 KBytes       
+[  5]   6.00-7.00   sec   237 MBytes  1990 Mbits/sec  136    666 KBytes       
+[  5]   7.00-8.00   sec   251 MBytes  2107 Mbits/sec  449    752 KBytes       
+[  5]   8.00-9.00   sec   238 MBytes  2000 Mbits/sec  804    780 KBytes       
+[  5]   9.00-10.00  sec   238 MBytes  1996 Mbits/sec  707    815 KBytes       
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  2.51 GBytes  2159 Mbits/sec  19646            sender
+[  5]   0.00-10.00  sec  2.51 GBytes  2159 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede servidor->cliente (iperf3) (1/10)
+Connecting to host 10.204.0.3, port 5201
+Reverse mode, remote host 10.204.0.3 is sending
+[  5] local 172.17.0.2 port 49086 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate
+[  5]   0.00-1.00   sec   110 MBytes   921 Mbits/sec                  (omitted)
+[  5]   1.00-2.00   sec   118 MBytes   990 Mbits/sec                  (omitted)
+[  5]   0.00-1.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   1.00-2.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   2.00-3.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   3.00-4.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   4.00-5.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   5.00-6.00   sec   118 MBytes   988 Mbits/sec                  
+[  5]   6.00-7.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   7.00-8.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   8.00-9.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   9.00-10.00  sec   118 MBytes   989 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec    0            sender
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede servidor->cliente (iperf3) (2/10)
+Connecting to host 10.204.0.3, port 5201
+Reverse mode, remote host 10.204.0.3 is sending
+[  5] local 172.17.0.2 port 47600 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate
+[  5]   0.00-1.00   sec   118 MBytes   988 Mbits/sec                  (omitted)
+[  5]   1.00-1.00   sec   118 MBytes   495 Mbits/sec                  
+[  5]   1.00-2.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   2.00-3.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   3.00-4.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   4.00-5.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   5.00-6.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   6.00-7.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   7.00-8.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   8.00-9.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   9.00-10.00  sec   118 MBytes   988 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec    0            sender
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede servidor->cliente (iperf3) (3/10)
+Connecting to host 10.204.0.3, port 5201
+Reverse mode, remote host 10.204.0.3 is sending
+[  5] local 172.17.0.2 port 48968 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate
+[  5]   0.00-1.00   sec   119 MBytes   995 Mbits/sec                  (omitted)
+[  5]   1.00-2.00   sec   118 MBytes   989 Mbits/sec                  (omitted)
+[  5]   0.00-1.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   1.00-2.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   2.00-3.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   3.00-4.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   4.00-5.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   5.00-6.00   sec   118 MBytes   988 Mbits/sec                  
+[  5]   6.00-7.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   7.00-8.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   8.00-9.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   9.00-10.00  sec   118 MBytes   989 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec    0            sender
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede servidor->cliente (iperf3) (4/10)
+Connecting to host 10.204.0.3, port 5201
+Reverse mode, remote host 10.204.0.3 is sending
+[  5] local 172.17.0.2 port 56030 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate
+[  5]   0.00-1.00   sec   119 MBytes   995 Mbits/sec                  (omitted)
+[  5]   1.00-2.00   sec   118 MBytes   990 Mbits/sec                  (omitted)
+[  5]   0.00-1.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   1.00-2.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   2.00-3.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   3.00-4.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   4.00-5.00   sec   118 MBytes   988 Mbits/sec                  
+[  5]   5.00-6.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   6.00-7.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   7.00-8.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   8.00-9.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   9.00-10.00  sec   118 MBytes   989 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec    0            sender
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede servidor->cliente (iperf3) (5/10)
+Connecting to host 10.204.0.3, port 5201
+Reverse mode, remote host 10.204.0.3 is sending
+[  5] local 172.17.0.2 port 47012 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate
+[  5]   0.00-1.00   sec   119 MBytes   994 Mbits/sec                  (omitted)
+[  5]   1.00-2.00   sec   118 MBytes   989 Mbits/sec                  (omitted)
+[  5]   0.00-1.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   1.00-2.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   2.00-3.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   3.00-4.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   4.00-5.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   5.00-6.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   6.00-7.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   7.00-8.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   8.00-9.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   9.00-10.00  sec   118 MBytes   989 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec    0            sender
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede servidor->cliente (iperf3) (6/10)
+Connecting to host 10.204.0.3, port 5201
+Reverse mode, remote host 10.204.0.3 is sending
+[  5] local 172.17.0.2 port 47610 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate
+[  5]   0.00-1.00   sec   120 MBytes  1003 Mbits/sec                  (omitted)
+[  5]   1.00-2.00   sec   118 MBytes   990 Mbits/sec                  (omitted)
+[  5]   0.00-1.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   1.00-2.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   2.00-3.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   3.00-4.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   4.00-5.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   5.00-6.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   6.00-7.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   7.00-8.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   8.00-9.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   9.00-10.00  sec   118 MBytes   989 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  1.15 GBytes   990 Mbits/sec    0            sender
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede servidor->cliente (iperf3) (7/10)
+Connecting to host 10.204.0.3, port 5201
+Reverse mode, remote host 10.204.0.3 is sending
+[  5] local 172.17.0.2 port 56480 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate
+[  5]   0.00-1.00   sec   117 MBytes   984 Mbits/sec                  (omitted)
+[  5]   1.00-2.00   sec   118 MBytes   989 Mbits/sec                  (omitted)
+[  5]   0.00-1.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   1.00-2.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   2.00-3.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   3.00-4.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   4.00-5.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   5.00-6.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   6.00-7.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   7.00-8.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   8.00-9.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   9.00-10.00  sec   118 MBytes   989 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec    0            sender
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede servidor->cliente (iperf3) (8/10)
+Connecting to host 10.204.0.3, port 5201
+Reverse mode, remote host 10.204.0.3 is sending
+[  5] local 172.17.0.2 port 38494 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate
+[  5]   0.00-1.00   sec   120 MBytes  1008 Mbits/sec                  (omitted)
+[  5]   1.00-2.00   sec   118 MBytes   989 Mbits/sec                  (omitted)
+[  5]   0.00-1.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   1.00-2.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   2.00-3.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   3.00-4.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   4.00-5.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   5.00-6.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   6.00-7.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   7.00-8.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   8.00-9.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   9.00-10.00  sec   118 MBytes   988 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec    0            sender
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede servidor->cliente (iperf3) (9/10)
+Connecting to host 10.204.0.3, port 5201
+Reverse mode, remote host 10.204.0.3 is sending
+[  5] local 172.17.0.2 port 37346 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate
+[  5]   0.00-1.00   sec   119 MBytes   995 Mbits/sec                  (omitted)
+[  5]   1.00-2.00   sec   118 MBytes   990 Mbits/sec                  (omitted)
+[  5]   0.00-1.00   sec   118 MBytes   988 Mbits/sec                  
+[  5]   1.00-2.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   2.00-3.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   3.00-4.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   4.00-5.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   5.00-6.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   6.00-7.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   7.00-8.00   sec   118 MBytes   988 Mbits/sec                  
+[  5]   8.00-9.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   9.00-10.00  sec   118 MBytes   989 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  1.15 GBytes   990 Mbits/sec    0            sender
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec                  receiver
+
+iperf Done.
+##### Rede servidor->cliente (iperf3) (10/10)
+Connecting to host 10.204.0.3, port 5201
+Reverse mode, remote host 10.204.0.3 is sending
+[  5] local 172.17.0.2 port 56450 connected to 10.204.0.3 port 5201
+[ ID] Interval           Transfer     Bitrate
+[  5]   0.00-1.00   sec   120 MBytes  1002 Mbits/sec                  (omitted)
+[  5]   1.00-2.00   sec   118 MBytes   989 Mbits/sec                  (omitted)
+[  5]   0.00-1.00   sec   118 MBytes   992 Mbits/sec                  
+[  5]   1.00-2.00   sec   118 MBytes   990 Mbits/sec                  
+[  5]   2.00-3.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   3.00-4.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   4.00-5.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   5.00-6.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   6.00-7.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   7.00-8.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   8.00-9.00   sec   118 MBytes   989 Mbits/sec                  
+[  5]   9.00-10.00  sec   118 MBytes   990 Mbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-10.00  sec  1.15 GBytes   990 Mbits/sec   74            sender
+[  5]   0.00-10.00  sec  1.15 GBytes   989 Mbits/sec                  receiver
+
+iperf Done.
