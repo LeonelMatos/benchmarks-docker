@@ -1,0 +1,26 @@
+grupo,metrica,unidade,n,media,desvio,min,max,tempo_s
+CPU 1 thread (sysbench),eventos,ev/s,10,1070.361,0.291,1070.070,1070.970,300.2
+CPU 1 thread (sysbench),lat p95,ms,10,0.940,0.000,0.940,0.940,300.2
+CPU 4 threads (sysbench),eventos,ev/s,10,3685.008,3.057,3676.770,3687.750,300.2
+CPU 4 threads (sysbench),lat p95,ms,10,1.100,0.000,1.100,1.100,300.2
+RAM (RAMspeed INTmem 8 GB),media,MB/s,10,23584.776,132.759,23265.750,23740.760,74.2
+RAM (STREAM 4 threads),Copy,MB/s,10,22569.560,135.871,22333.900,22724.100,4.6
+RAM (STREAM 4 threads),Scale,MB/s,10,25315.640,190.653,25070.600,25719.100,4.6
+RAM (STREAM 4 threads),Add,MB/s,10,26313.670,214.094,26005.100,26738.000,4.6
+RAM (STREAM 4 threads),Triad,MB/s,10,26354.860,194.457,26109.700,26645.300,4.6
+Disco (IOzone 1 GB bloco 4k),escrita,MiB/s,10,12.930,0.095,12.900,13.200,3176.1
+Disco (IOzone 1 GB bloco 4k),leitura,MiB/s,10,12.900,0.000,12.900,12.900,3176.1
+Disco seq. escrita (fio 1M),largura,MiB/s,10,154.000,0.000,154.000,154.000,355.3
+Disco seq. escrita (fio 1M),IOPS,IOPS,10,153.000,0.000,153.000,153.000,355.3
+Disco seq. escrita (fio 1M),lat p99,us,10,52166.000,0.000,52166.000,52166.000,355.3
+Disco seq. leitura (fio 1M),largura,MiB/s,10,154.000,0.000,154.000,154.000,355.3
+Disco seq. leitura (fio 1M),IOPS,IOPS,10,153.000,0.000,153.000,153.000,355.3
+Disco seq. leitura (fio 1M),lat p99,us,10,52166.000,0.000,52166.000,52166.000,355.3
+Disco aleat. escrita (fio 4k),largura,MiB/s,10,12.900,0.000,12.900,12.900,355.3
+Disco aleat. escrita (fio 4k),IOPS,IOPS,10,3297.900,0.316,3297.000,3298.000,355.3
+Disco aleat. escrita (fio 4k),lat p99,us,10,10682.000,0.000,10682.000,10682.000,355.3
+Disco aleat. leitura (fio 4k),largura,MiB/s,10,12.900,0.000,12.900,12.900,355.3
+Disco aleat. leitura (fio 4k),IOPS,IOPS,10,3298.000,0.000,3298.000,3298.000,355.3
+Disco aleat. leitura (fio 4k),lat p99,us,10,10682.000,0.000,10682.000,10682.000,355.3
+Rede cliente->servidor (iperf3),recebido,Mbit/s,10,6731.100,3946.509,1901.000,9833.000,120.4
+Rede servidor->cliente (iperf3),recebido,Mbit/s,10,989.000,0.000,989.000,989.000,120.2

@@ -1,0 +1,26 @@
+grupo,metrica,unidade,n,media,desvio,min,max,tempo_s
+CPU 1 thread (sysbench),eventos,ev/s,10,1076.166,0.439,1075.730,1076.990,300.2
+CPU 1 thread (sysbench),lat p95,ms,10,0.940,0.000,0.940,0.940,300.2
+CPU 4 threads (sysbench),eventos,ev/s,10,3340.570,1.443,3338.290,3342.730,300.2
+CPU 4 threads (sysbench),lat p95,ms,10,1.210,0.000,1.210,1.210,300.2
+RAM (RAMspeed INTmem 8 GB),media,MB/s,10,23734.991,98.222,23604.360,23880.220,73.7
+RAM (STREAM 4 threads),Copy,MB/s,10,22675.360,144.513,22412.200,22883.700,4.4
+RAM (STREAM 4 threads),Scale,MB/s,10,25873.850,180.739,25662.100,26152.100,4.4
+RAM (STREAM 4 threads),Add,MB/s,10,26840.600,216.465,26566.500,27238.700,4.4
+RAM (STREAM 4 threads),Triad,MB/s,10,26865.630,244.984,26333.000,27216.600,4.4
+Disco (IOzone 1 GB bloco 4k),escrita,MiB/s,10,12.930,0.095,12.900,13.200,3176.1
+Disco (IOzone 1 GB bloco 4k),leitura,MiB/s,10,12.900,0.000,12.900,12.900,3176.1
+Disco seq. escrita (fio 1M),largura,MiB/s,10,153.990,0.032,153.900,154.000,355.4
+Disco seq. escrita (fio 1M),IOPS,IOPS,10,153.000,0.000,153.000,153.000,355.4
+Disco seq. escrita (fio 1M),lat p99,us,10,52166.000,0.000,52166.000,52166.000,355.4
+Disco seq. leitura (fio 1M),largura,MiB/s,10,154.000,0.000,154.000,154.000,355.3
+Disco seq. leitura (fio 1M),IOPS,IOPS,10,153.000,0.000,153.000,153.000,355.3
+Disco seq. leitura (fio 1M),lat p99,us,10,52166.000,0.000,52166.000,52166.000,355.3
+Disco aleat. escrita (fio 4k),largura,MiB/s,10,12.900,0.000,12.900,12.900,355.4
+Disco aleat. escrita (fio 4k),IOPS,IOPS,10,3297.900,0.316,3297.000,3298.000,355.4
+Disco aleat. escrita (fio 4k),lat p99,us,10,10433.100,130.270,10158.000,10551.000,355.4
+Disco aleat. leitura (fio 4k),largura,MiB/s,10,12.900,0.000,12.900,12.900,355.3
+Disco aleat. leitura (fio 4k),IOPS,IOPS,10,3297.900,0.316,3297.000,3298.000,355.3
+Disco aleat. leitura (fio 4k),lat p99,us,10,10682.000,0.000,10682.000,10682.000,355.3
+Rede cliente->servidor (iperf3),recebido,Mbit/s,10,6666.400,3740.233,1974.000,9794.000,120.4
+Rede servidor->cliente (iperf3),recebido,Mbit/s,10,989.000,0.000,989.000,989.000,120.2
