@@ -1,0 +1,145 @@
+Benchmark iniciado em: 2026-12-04 00:30:23
+Máquina: localhost
+
+==================================================
+INFORMAÇÃO DO SISTEMA
+==================================================
+Kernel: 6.18.60
+Virtualização: desconhecida
+Uptime (a partir do arranque do kernel): 2026-12-04 00:30:20
+CPU(s):                                  5
+Model name:                              Intel(R) Xeon(R) CPU @ 2.00GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      3
+L3 cache:                                38.5 MiB (1 instance)
+
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       399Mi        15Gi       4.0Ki        52Mi        15Gi
+Swap:             0B          0B          0B
+
+NAME     SIZE ROTA MODEL
+nbd0       0B    0 
+nbd1       0B    0 
+nbd2       0B    0 
+nbd3       0B    0 
+nbd4       0B    0 
+nbd5       0B    0 
+nbd6       0B    0 
+nbd7       0B    0 
+pmem1    256M    0 
+pmem0    704M    0 
+pmem2    224M    0 
+nvme0n1    2T    0 nvme0
+nvme0n2  2.5G    0 nvme0
+nvme0n3  2.5G    0 nvme0
+nvme0n4  2.5G    0 nvme0
+nvme0n5  2.5G    0 nvme0
+nbd8       0B    0 
+nbd9       0B    0 
+nbd10      0B    0 
+nbd11      0B    0 
+nbd12      0B    0 
+nbd13      0B    0 
+nbd14      0B    0 
+nbd15      0B    0 
+
+Disco de teste: /dev/mapper/md0 (ext4), 9.3G livres
+
+==================================================
+PROGRAMAS
+==================================================
+
+  gcc            gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+  sysbench       sysbench 1.0.20
+  iozone         Version 3.508
+  fio            fio-3.41
+  iperf3         iperf 3.20 (cJSON 1.7.15)
+  STREAM         Revision: $Id: stream.c,v 5.10 2013/01/17 16:01:06 mccalpin Exp mccalpin $
+  RAMspeed/SMP   RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+Repetições por teste: 1
+Duração mínima: 50 s só com o sysbench e o fio; os outros testes acrescentam mais.
+
+== CPU 1 thread (sysbench) ==
+  [1/1]  eventos 917.7 ev/s   lat p95 1.18 ms   (5.3 s)
+	Tempo deste teste: 5.4 s
+
+== CPU 5 threads (sysbench) ==
+  [1/1]  eventos 3508 ev/s   lat p95 1.25 ms   (5.3 s)
+	Tempo deste teste: 5.3 s
+
+== RAM (RAMspeed INTmem 8 GB) ==
+  [1/1]  media 24229 MB/s   (7.8 s)
+	Tempo deste teste: 7.8 s
+
+== RAM (STREAM 5 threads) ==
+  [1/1]  Copy 47423 MB/s   Scale 49828 MB/s   Add 58083 MB/s   Triad 55775 MB/s   (0.6 s)
+	Tempo deste teste: 0.6 s
+
+== Disco (IOzone 1 GB bloco 4k) ==
+  [1/1]  escrita 39.50 MiB/s   leitura 21.30 MiB/s   (2m 25s)
+	Tempo deste teste: 2m 25s
+
+== Disco seq. escrita (fio 1M) ==
+  [1/1]  largura 200.2 MiB/s   IOPS 198.0 IOPS   lat p99 57933 us   (10 s)
+	Tempo deste teste: 10 s
+
+== Disco seq. leitura (fio 1M) ==
+  [1/1]  largura 201.0 MiB/s   IOPS 199.0 IOPS   lat p99 72876 us   (11 s)
+	Tempo deste teste: 11 s
+
+== Disco aleat. escrita (fio 4k) ==
+  [1/1]  largura 184.9 MiB/s   IOPS 47335 IOPS   lat p99 2637 us   (10 s)
+	Tempo deste teste: 10 s
+
+== Disco aleat. leitura (fio 4k) ==
+  [1/1]  largura 194.3 MiB/s   IOPS 49738 IOPS   lat p99 2539 us   (10 s)
+	Tempo deste teste: 10 s
+
+== Rede (iperf3) ==
+  (a saltar: nenhum servidor indicado; usa /opt/benchmark.sh IP_DO_SERVIDOR)
+
+==================================================
+RESUMO FINAL
+==================================================
+    Métrica           n     Média    Desvio      CV %       Mín       Máx
+  CPU 1 thread (sysbench)  [5.4 s]
+    eventos           1     917.7         -         -     917.7     917.7
+    lat p95           1      1.18         -         -      1.18      1.18
+  CPU 5 threads (sysbench)  [5.3 s]
+    eventos           1      3508         -         -      3508      3508
+    lat p95           1      1.25         -         -      1.25      1.25
+  RAM (RAMspeed INTmem 8 GB)  [7.8 s]
+    media             1     24229         -         -     24229     24229
+  RAM (STREAM 5 threads)  [0.6 s]
+    Copy              1     47423         -         -     47423     47423
+    Scale             1     49828         -         -     49828     49828
+    Add               1     58083         -         -     58083     58083
+    Triad             1     55775         -         -     55775     55775
+  Disco (IOzone 1 GB bloco 4k)  [2m 25s]
+    escrita           1     39.50         -         -     39.50     39.50
+    leitura           1     21.30         -         -     21.30     21.30
+  Disco seq. escrita (fio 1M)  [10 s]
+    largura           1     200.2         -         -     200.2     200.2
+    IOPS              1     198.0         -         -     198.0     198.0
+    lat p99           1     57933         -         -     57933     57933
+  Disco seq. leitura (fio 1M)  [11 s]
+    largura           1     201.0         -         -     201.0     201.0
+    IOPS              1     199.0         -         -     199.0     199.0
+    lat p99           1     72876         -         -     72876     72876
+  Disco aleat. escrita (fio 4k)  [10 s]
+    largura           1     184.9         -         -     184.9     184.9
+    IOPS              1     47335         -         -     47335     47335
+    lat p99           1      2637         -         -      2637      2637
+  Disco aleat. leitura (fio 4k)  [10 s]
+    largura           1     194.3         -         -     194.3     194.3
+    IOPS              1     49738         -         -     49738     49738
+    lat p99           1      2539         -         -      2539      2539
+
+Não executado: Rede (iperf3) (nenhum servidor indicado; usa /opt/benchmark.sh IP_DO_SERVIDOR)
+
+  Tempo total: 3m 36s
+  Desvio = desvio padrão entre repetições; CV = desvio/média (acima de 5% os
+  resultados são pouco estáveis). Nas latências, menor é melhor.
+
+Benchmark terminado em: 2026-12-04 00:33:59

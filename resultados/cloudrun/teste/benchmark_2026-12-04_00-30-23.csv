@@ -1,0 +1,24 @@
+grupo,metrica,unidade,n,media,desvio,min,max,tempo_s
+CPU 1 thread (sysbench),eventos,ev/s,1,917.700,,917.700,917.700,5.4
+CPU 1 thread (sysbench),lat p95,ms,1,1.180,,1.180,1.180,5.4
+CPU 5 threads (sysbench),eventos,ev/s,1,3508.440,,3508.440,3508.440,5.3
+CPU 5 threads (sysbench),lat p95,ms,1,1.250,,1.250,1.250,5.3
+RAM (RAMspeed INTmem 8 GB),media,MB/s,1,24228.850,,24228.850,24228.850,7.8
+RAM (STREAM 5 threads),Copy,MB/s,1,47423.400,,47423.400,47423.400,0.6
+RAM (STREAM 5 threads),Scale,MB/s,1,49828.400,,49828.400,49828.400,0.6
+RAM (STREAM 5 threads),Add,MB/s,1,58082.800,,58082.800,58082.800,0.6
+RAM (STREAM 5 threads),Triad,MB/s,1,55775.300,,55775.300,55775.300,0.6
+Disco (IOzone 1 GB bloco 4k),escrita,MiB/s,1,39.500,,39.500,39.500,145.6
+Disco (IOzone 1 GB bloco 4k),leitura,MiB/s,1,21.300,,21.300,21.300,145.6
+Disco seq. escrita (fio 1M),largura,MiB/s,1,200.200,,200.200,200.200,10.9
+Disco seq. escrita (fio 1M),IOPS,IOPS,1,198.000,,198.000,198.000,10.9
+Disco seq. escrita (fio 1M),lat p99,us,1,57933.000,,57933.000,57933.000,10.9
+Disco seq. leitura (fio 1M),largura,MiB/s,1,201.000,,201.000,201.000,11.0
+Disco seq. leitura (fio 1M),IOPS,IOPS,1,199.000,,199.000,199.000,11.0
+Disco seq. leitura (fio 1M),lat p99,us,1,72876.000,,72876.000,72876.000,11.0
+Disco aleat. escrita (fio 4k),largura,MiB/s,1,184.900,,184.900,184.900,10.9
+Disco aleat. escrita (fio 4k),IOPS,IOPS,1,47335.000,,47335.000,47335.000,10.9
+Disco aleat. escrita (fio 4k),lat p99,us,1,2637.000,,2637.000,2637.000,10.9
+Disco aleat. leitura (fio 4k),largura,MiB/s,1,194.300,,194.300,194.300,10.8
+Disco aleat. leitura (fio 4k),IOPS,IOPS,1,49738.000,,49738.000,49738.000,10.8
+Disco aleat. leitura (fio 4k),lat p99,us,1,2539.000,,2539.000,2539.000,10.8

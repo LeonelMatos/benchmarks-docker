@@ -1,0 +1,1540 @@
+##### CPU 1 thread (sysbench) (1/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   931.24
+
+General statistics:
+    total time:                          30.0010s
+    total number of events:              27940
+
+Latency (ms):
+         min:                                    0.98
+         avg:                                    1.07
+         max:                                    5.91
+         95th percentile:                        1.18
+         sum:                                29992.26
+
+Threads fairness:
+    events (avg/stddev):           27940.0000/0.00
+    execution time (avg/stddev):   29.9923/0.00
+
+##### CPU 1 thread (sysbench) (2/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   933.21
+
+General statistics:
+    total time:                          30.0009s
+    total number of events:              27999
+
+Latency (ms):
+         min:                                    0.97
+         avg:                                    1.07
+         max:                                    8.91
+         95th percentile:                        1.18
+         sum:                                29991.61
+
+Threads fairness:
+    events (avg/stddev):           27999.0000/0.00
+    execution time (avg/stddev):   29.9916/0.00
+
+##### CPU 1 thread (sysbench) (3/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   932.70
+
+General statistics:
+    total time:                          30.0002s
+    total number of events:              27983
+
+Latency (ms):
+         min:                                    0.97
+         avg:                                    1.07
+         max:                                    4.55
+         95th percentile:                        1.16
+         sum:                                29992.88
+
+Threads fairness:
+    events (avg/stddev):           27983.0000/0.00
+    execution time (avg/stddev):   29.9929/0.00
+
+##### CPU 1 thread (sysbench) (4/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   926.21
+
+General statistics:
+    total time:                          30.0010s
+    total number of events:              27789
+
+Latency (ms):
+         min:                                    0.97
+         avg:                                    1.08
+         max:                                    7.21
+         95th percentile:                        1.18
+         sum:                                29993.92
+
+Threads fairness:
+    events (avg/stddev):           27789.0000/0.00
+    execution time (avg/stddev):   29.9939/0.00
+
+##### CPU 1 thread (sysbench) (5/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   932.50
+
+General statistics:
+    total time:                          30.0014s
+    total number of events:              27978
+
+Latency (ms):
+         min:                                    0.98
+         avg:                                    1.07
+         max:                                   14.17
+         95th percentile:                        1.18
+         sum:                                29993.18
+
+Threads fairness:
+    events (avg/stddev):           27978.0000/0.00
+    execution time (avg/stddev):   29.9932/0.00
+
+##### CPU 1 thread (sysbench) (6/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   938.64
+
+General statistics:
+    total time:                          30.0002s
+    total number of events:              28161
+
+Latency (ms):
+         min:                                    0.98
+         avg:                                    1.07
+         max:                                    6.76
+         95th percentile:                        1.18
+         sum:                                29991.52
+
+Threads fairness:
+    events (avg/stddev):           28161.0000/0.00
+    execution time (avg/stddev):   29.9915/0.00
+
+##### CPU 1 thread (sysbench) (7/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   938.24
+
+General statistics:
+    total time:                          30.0012s
+    total number of events:              28150
+
+Latency (ms):
+         min:                                    0.98
+         avg:                                    1.07
+         max:                                    5.67
+         95th percentile:                        1.16
+         sum:                                29994.74
+
+Threads fairness:
+    events (avg/stddev):           28150.0000/0.00
+    execution time (avg/stddev):   29.9947/0.00
+
+##### CPU 1 thread (sysbench) (8/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   942.09
+
+General statistics:
+    total time:                          30.0002s
+    total number of events:              28265
+
+Latency (ms):
+         min:                                    0.97
+         avg:                                    1.06
+         max:                                    7.45
+         95th percentile:                        1.16
+         sum:                                29992.55
+
+Threads fairness:
+    events (avg/stddev):           28265.0000/0.00
+    execution time (avg/stddev):   29.9926/0.00
+
+##### CPU 1 thread (sysbench) (9/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   938.97
+
+General statistics:
+    total time:                          30.0001s
+    total number of events:              28171
+
+Latency (ms):
+         min:                                    0.97
+         avg:                                    1.06
+         max:                                    5.75
+         95th percentile:                        1.16
+         sum:                                29992.04
+
+Threads fairness:
+    events (avg/stddev):           28171.0000/0.00
+    execution time (avg/stddev):   29.9920/0.00
+
+##### CPU 1 thread (sysbench) (10/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 1
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:   938.66
+
+General statistics:
+    total time:                          30.0005s
+    total number of events:              28162
+
+Latency (ms):
+         min:                                    0.98
+         avg:                                    1.07
+         max:                                    2.12
+         95th percentile:                        1.16
+         sum:                                29993.65
+
+Threads fairness:
+    events (avg/stddev):           28162.0000/0.00
+    execution time (avg/stddev):   29.9937/0.00
+
+##### CPU 4 threads (sysbench) (1/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3538.08
+
+General statistics:
+    total time:                          30.0011s
+    total number of events:              106153
+
+Latency (ms):
+         min:                                    0.98
+         avg:                                    1.13
+         max:                                    5.24
+         95th percentile:                        1.18
+         sum:                               119972.22
+
+Threads fairness:
+    events (avg/stddev):           26538.2500/129.04
+    execution time (avg/stddev):   29.9931/0.00
+
+##### CPU 4 threads (sysbench) (2/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3577.50
+
+General statistics:
+    total time:                          30.0008s
+    total number of events:              107334
+
+Latency (ms):
+         min:                                    0.98
+         avg:                                    1.12
+         max:                                   14.27
+         95th percentile:                        1.18
+         sum:                               119970.63
+
+Threads fairness:
+    events (avg/stddev):           26833.5000/199.25
+    execution time (avg/stddev):   29.9927/0.00
+
+##### CPU 4 threads (sysbench) (3/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3519.87
+
+General statistics:
+    total time:                          30.0009s
+    total number of events:              105607
+
+Latency (ms):
+         min:                                    0.98
+         avg:                                    1.14
+         max:                                    7.38
+         95th percentile:                        1.18
+         sum:                               119967.03
+
+Threads fairness:
+    events (avg/stddev):           26401.7500/92.86
+    execution time (avg/stddev):   29.9918/0.00
+
+##### CPU 4 threads (sysbench) (4/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3537.45
+
+General statistics:
+    total time:                          30.0010s
+    total number of events:              106134
+
+Latency (ms):
+         min:                                    0.98
+         avg:                                    1.13
+         max:                                   11.42
+         95th percentile:                        1.18
+         sum:                               119968.84
+
+Threads fairness:
+    events (avg/stddev):           26533.5000/173.33
+    execution time (avg/stddev):   29.9922/0.00
+
+##### CPU 4 threads (sysbench) (5/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3564.22
+
+General statistics:
+    total time:                          30.0012s
+    total number of events:              106937
+
+Latency (ms):
+         min:                                    0.98
+         avg:                                    1.12
+         max:                                   14.53
+         95th percentile:                        1.18
+         sum:                               119966.31
+
+Threads fairness:
+    events (avg/stddev):           26734.2500/206.27
+    execution time (avg/stddev):   29.9916/0.00
+
+##### CPU 4 threads (sysbench) (6/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3562.33
+
+General statistics:
+    total time:                          30.0007s
+    total number of events:              106879
+
+Latency (ms):
+         min:                                    0.98
+         avg:                                    1.12
+         max:                                   13.97
+         95th percentile:                        1.18
+         sum:                               119970.27
+
+Threads fairness:
+    events (avg/stddev):           26719.7500/171.88
+    execution time (avg/stddev):   29.9926/0.00
+
+##### CPU 4 threads (sysbench) (7/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3566.43
+
+General statistics:
+    total time:                          30.0012s
+    total number of events:              107005
+
+Latency (ms):
+         min:                                    0.98
+         avg:                                    1.12
+         max:                                    7.36
+         95th percentile:                        1.18
+         sum:                               119972.42
+
+Threads fairness:
+    events (avg/stddev):           26751.2500/238.91
+    execution time (avg/stddev):   29.9931/0.00
+
+##### CPU 4 threads (sysbench) (8/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3551.12
+
+General statistics:
+    total time:                          30.0010s
+    total number of events:              106544
+
+Latency (ms):
+         min:                                    0.97
+         avg:                                    1.13
+         max:                                    8.09
+         95th percentile:                        1.18
+         sum:                               119964.53
+
+Threads fairness:
+    events (avg/stddev):           26636.0000/305.71
+    execution time (avg/stddev):   29.9911/0.00
+
+##### CPU 4 threads (sysbench) (9/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3564.37
+
+General statistics:
+    total time:                          30.0004s
+    total number of events:              106939
+
+Latency (ms):
+         min:                                    0.97
+         avg:                                    1.12
+         max:                                    7.58
+         95th percentile:                        1.18
+         sum:                               119970.29
+
+Threads fairness:
+    events (avg/stddev):           26734.7500/226.77
+    execution time (avg/stddev):   29.9926/0.00
+
+##### CPU 4 threads (sysbench) (10/10)
+sysbench 1.0.20 (using system LuaJIT 2.1.1761786044)
+
+Running the test with following options:
+Number of threads: 4
+Initializing random number generator from current time
+
+
+Prime numbers limit: 10000
+
+Initializing worker threads...
+
+Threads started!
+
+CPU speed:
+    events per second:  3536.14
+
+General statistics:
+    total time:                          30.0006s
+    total number of events:              106093
+
+Latency (ms):
+         min:                                    0.98
+         avg:                                    1.13
+         max:                                   14.61
+         95th percentile:                        1.18
+         sum:                               119969.00
+
+Threads fairness:
+    events (avg/stddev):           26523.2500/180.57
+    execution time (avg/stddev):   29.9922/0.00
+
+##### RAM (RAMspeed INTmem 8 GB) (1/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      23694.36 MB/s
+INTEGER   Scale:     23628.91 MB/s
+INTEGER   Add:       24774.11 MB/s
+INTEGER   Triad:     24717.57 MB/s
+---
+INTEGER   AVERAGE:   24203.74 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (2/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      23583.58 MB/s
+INTEGER   Scale:     23632.47 MB/s
+INTEGER   Add:       24617.27 MB/s
+INTEGER   Triad:     24470.95 MB/s
+---
+INTEGER   AVERAGE:   24076.07 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (3/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      23839.47 MB/s
+INTEGER   Scale:     23439.28 MB/s
+INTEGER   Add:       24483.43 MB/s
+INTEGER   Triad:     24430.92 MB/s
+---
+INTEGER   AVERAGE:   24048.28 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (4/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      24250.24 MB/s
+INTEGER   Scale:     24262.21 MB/s
+INTEGER   Add:       24817.26 MB/s
+INTEGER   Triad:     24233.02 MB/s
+---
+INTEGER   AVERAGE:   24390.68 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (5/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      24155.65 MB/s
+INTEGER   Scale:     24045.16 MB/s
+INTEGER   Add:       24413.19 MB/s
+INTEGER   Triad:     24150.53 MB/s
+---
+INTEGER   AVERAGE:   24191.13 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (6/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      23293.65 MB/s
+INTEGER   Scale:     23438.81 MB/s
+INTEGER   Add:       24594.61 MB/s
+INTEGER   Triad:     24203.33 MB/s
+---
+INTEGER   AVERAGE:   23882.60 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (7/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      24059.60 MB/s
+INTEGER   Scale:     23675.53 MB/s
+INTEGER   Add:       24027.94 MB/s
+INTEGER   Triad:     23915.96 MB/s
+---
+INTEGER   AVERAGE:   23919.76 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (8/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      24019.63 MB/s
+INTEGER   Scale:     23732.44 MB/s
+INTEGER   Add:       24403.69 MB/s
+INTEGER   Triad:     23813.10 MB/s
+---
+INTEGER   AVERAGE:   23992.22 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (9/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      23490.34 MB/s
+INTEGER   Scale:     23704.64 MB/s
+INTEGER   Add:       24531.19 MB/s
+INTEGER   Triad:     24476.07 MB/s
+---
+INTEGER   AVERAGE:   24050.56 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (RAMspeed INTmem 8 GB) (10/10)
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+INTEGER   Copy:      23932.64 MB/s
+INTEGER   Scale:     23597.85 MB/s
+INTEGER   Add:       24423.14 MB/s
+INTEGER   Triad:     24186.06 MB/s
+---
+INTEGER   AVERAGE:   24034.92 MB/s
+
+RAMspeed/SMP (GENERIC) v3.5.0 by Rhett M. Hollander and Paul V. Bolotoff, 2002-09
+
+8Gb per pass mode, 2 processes
+
+##### RAM (STREAM 4 threads) (1/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 2430 microseconds.
+   (= 2430 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           38572.7     0.004743     0.004148     0.008850
+Scale:          45365.3     0.003970     0.003527     0.006665
+Add:            49310.9     0.005003     0.004867     0.005192
+Triad:          48456.4     0.005478     0.004953     0.008995
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (2/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 2318 microseconds.
+   (= 2318 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           38892.4     0.004259     0.004114     0.004406
+Scale:          46189.6     0.003587     0.003464     0.003712
+Add:            49649.0     0.004912     0.004834     0.004978
+Triad:          49080.1     0.005414     0.004890     0.008710
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (3/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 2300 microseconds.
+   (= 2300 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           38158.2     0.004723     0.004193     0.007965
+Scale:          45742.5     0.003642     0.003498     0.003790
+Add:            49781.6     0.005396     0.004821     0.008515
+Triad:          48505.4     0.005069     0.004948     0.005320
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (4/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 2526 microseconds.
+   (= 2526 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           38628.3     0.004280     0.004142     0.004542
+Scale:          45353.0     0.004047     0.003528     0.007382
+Add:            49526.8     0.004953     0.004846     0.005155
+Triad:          49405.3     0.004995     0.004858     0.005103
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (5/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 2320 microseconds.
+   (= 2320 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           39594.6     0.004620     0.004041     0.007801
+Scale:          45531.5     0.003638     0.003514     0.003855
+Add:            49690.6     0.004939     0.004830     0.005094
+Triad:          48622.6     0.005069     0.004936     0.005241
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (6/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 2390 microseconds.
+   (= 2390 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           38628.3     0.004636     0.004142     0.007722
+Scale:          44028.9     0.003780     0.003634     0.003987
+Add:            48650.8     0.005023     0.004933     0.005162
+Triad:          49089.7     0.005428     0.004889     0.008623
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (7/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 2304 microseconds.
+   (= 2304 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           38104.1     0.004312     0.004199     0.004427
+Scale:          45636.8     0.003813     0.003506     0.005663
+Add:            49597.6     0.005021     0.004839     0.005392
+Triad:          48851.4     0.005427     0.004913     0.008840
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (8/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 2402 microseconds.
+   (= 2402 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           37807.8     0.004316     0.004232     0.004442
+Scale:          45454.4     0.003618     0.003520     0.003808
+Add:            49001.3     0.005001     0.004898     0.005223
+Triad:          48514.8     0.005481     0.004947     0.008340
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (9/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 2386 microseconds.
+   (= 2386 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           37959.6     0.004315     0.004215     0.004451
+Scale:          45157.7     0.004041     0.003543     0.007241
+Add:            49927.2     0.004987     0.004807     0.005083
+Triad:          48768.6     0.005446     0.004921     0.008638
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### RAM (STREAM 4 threads) (10/10)
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 10000000 (elements), Offset = 0 (elements)
+Memory per array = 76.3 MiB (= 0.1 GiB).
+Total memory required = 228.9 MiB (= 0.2 GiB).
+Each kernel will be executed 10 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 4
+Number of Threads counted = 4
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 2509 microseconds.
+   (= 2509 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           38240.8     0.004325     0.004184     0.004433
+Scale:          45755.0     0.003578     0.003497     0.003811
+Add:            49791.4     0.004922     0.004820     0.005096
+Triad:          49415.0     0.005020     0.004857     0.005186
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+##### Disco (IOzone 1 GB bloco 4k) (1/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Fri Dec  4 00:50:24 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /mnt/disco/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     40541     44130     21871     21691                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (2/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Fri Dec  4 00:52:50 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /mnt/disco/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     39968     44910     22301     22186                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (3/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Fri Dec  4 00:55:14 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /mnt/disco/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     37439     44895     22332     22170                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (4/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Fri Dec  4 00:57:40 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /mnt/disco/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     41592     43215     21606     19094                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (5/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Fri Dec  4 01:00:13 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /mnt/disco/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     31998     39229     19224     19328                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (6/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Fri Dec  4 01:03:02 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /mnt/disco/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     36094     39372     19206     18027                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (7/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Fri Dec  4 01:05:51 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /mnt/disco/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     34906     39015     19347     21579                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (8/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Fri Dec  4 01:08:31 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /mnt/disco/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     41005     44654     22116     21753                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (9/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Fri Dec  4 01:10:56 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /mnt/disco/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     40163     44720     22161     22121                                                                                  
+
+iozone test complete.
+##### Disco (IOzone 1 GB bloco 4k) (10/10)
+	Iozone: Performance Test of File I/O
+	        Version $Revision: 3.508 $
+		Compiled for 64 bit mode.
+		Build: linux-AMD64 
+
+	Contributors:William Norcott, Don Capps, Isom Crawford, Kirby Collins
+	             Al Slater, Scott Rhine, Mike Wisner, Ken Goss
+	             Steve Landherr, Brad Smith, Mark Kelly, Dr. Alain CYR,
+	             Randy Dunlap, Mark Montague, Dan Million, Gavin Brebner,
+	             Jean-Marc Zucconi, Jeff Blomberg, Benny Halevy, Dave Boone,
+	             Erik Habbinga, Kris Strecker, Walter Wong, Joshua Root,
+	             Fabrice Bacchella, Zhenghua Xue, Qin Li, Darren Sawyer,
+	             Vangel Bojaxhi, Ben England, Vikentsi Lapa,
+	             Alexey Skidanov, Sudhir Kumar.
+
+	Run began: Fri Dec  4 01:13:20 2026
+
+	O_DIRECT feature enabled
+	File size set to 1048576 kB
+	Record Size 4 kB
+	Command line used: iozone -i 0 -i 1 -I -s 1g -r 4k -f /mnt/disco/iozone_file
+	Output is in kBytes/sec
+	Time Resolution = 0.000001 seconds.
+	Processor cache size set to 1024 kBytes.
+	Processor cache line size set to 32 bytes.
+	File stride size set to 17 * record size.
+                                                                    random    random      bkwd     record     stride                                        
+              kB  reclen    write    rewrite      read    reread      read     write      read    rewrite       read    fwrite  frewrite     fread   freread
+         1048576       4     41081     44208     22194     22037                                                                                  
+
+iozone test complete.
+##### Disco seq. escrita (fio 1M) (1/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;6152192;204772;199;30044;465;3241;620.878451;113.211627;12461;84514;39395.803005;13503.029077;1.000000%=13041;5.000000%=13828;10.000000%=14221;20.000000%=34865;30.000000%=36438;40.000000%=46399;50.000000%=47972;60.000000%=48496;70.000000%=48496;80.000000%=49020;90.000000%=49545;95.000000%=50069;99.000000%=50069;99.500000%=50069;99.900000%=50593;99.950000%=51642;99.990000%=84410;0%=0;0%=0;0%=0;13046;85082;40016.655212;13499.784113;200704;208896;100.000000%;204990.733333;1386.512560;1.108411%;11.523483%;1809;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;20.00%;77.75%;2.37%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;56097;0;0;0;1984896;1984896;99.79%;slaves;0;56150;0;0;0;1983548;1983548;99.65%;md0;0;56150;0;0;0;1983548;1983548;99.65%;slaves;0;7023;0;7021;0;249100;249100;99.64%;nvme0n4;0;7019;0;7012;0;236831;236831;98.45%;nvme0n2;0;7021;0;7014;0;241567;241568;98.31%;nvme0n5;0;7019;0;7012;0;242176;242177;98.88%;nvme0n3;0;7035;0;7046;0;275827;275827;99.64%
+##### Disco seq. escrita (fio 1M) (2/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;6156288;204888;199;30047;474;1224;594.492188;70.113600;17864;67161;39414.536486;12049.475690;1.000000%=18743;5.000000%=19529;10.000000%=19791;20.000000%=28966;30.000000%=30801;40.000000%=46923;50.000000%=47972;60.000000%=48496;70.000000%=49020;80.000000%=49020;90.000000%=49545;95.000000%=49545;99.000000%=50069;99.500000%=50069;99.900000%=50593;99.950000%=51118;99.990000%=67633;0%=0;0%=0;0%=0;18532;67724;40008.980860;12060.030052;201106;208896;100.000000%;204996.666667;2077.491110;1.274712%;10.780137%;1220;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;11.07%;87.49%;1.55%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;56082;0;0;0;2133976;2133976;99.80%;slaves;0;56165;0;0;0;2134200;2134200;99.67%;md0;0;56165;0;0;0;2134200;2134200;99.67%;slaves;0;7028;0;7019;0;268234;268235;98.99%;nvme0n4;0;7025;0;7018;0;252486;252487;98.94%;nvme0n2;0;7025;0;7018;0;280416;280416;97.75%;nvme0n5;0;7025;0;7018;0;255430;255432;98.99%;nvme0n3;0;7039;0;7025;0;284607;284608;98.93%
+##### Disco seq. escrita (fio 1M) (3/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;6153216;204888;199;30032;444;3925;604.304184;125.373031;4216;74790;39408.205496;11752.271389;1.000000%=22675;5.000000%=23461;10.000000%=23986;20.000000%=25296;30.000000%=26607;40.000000%=31326;50.000000%=47972;60.000000%=48496;70.000000%=49020;80.000000%=49020;90.000000%=49545;95.000000%=49545;99.000000%=50069;99.500000%=51118;99.900000%=71827;99.950000%=73924;99.990000%=74973;0%=0;0%=0;0%=0;5764;75424;40012.453803;11769.111502;203158;207262;100.000000%;205031.966667;900.790048;1.618328%;10.662316%;1225;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.20%;0.05%;98.15%;1.72%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;56092;0;0;0;2062356;2062356;99.79%;slaves;0;56149;0;0;0;2061800;2061800;99.66%;md0;0;56149;0;0;0;2061800;2061800;99.66%;slaves;0;7026;0;7017;0;259237;259238;99.16%;nvme0n4;0;7023;0;7016;0;262772;262772;98.89%;nvme0n2;0;7023;0;7016;0;238563;238564;90.67%;nvme0n5;0;7023;0;7016;0;263358;263358;98.80%;nvme0n3;0;7037;0;7023;0;272258;272258;99.16%
+##### Disco seq. escrita (fio 1M) (4/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;6151168;204888;199;30022;449;49006;619.201872;1032.649261;4366;89362;39402.068317;10884.391158;1.000000%=11337;5.000000%=19791;10.000000%=20316;20.000000%=30539;30.000000%=36962;40.000000%=38535;50.000000%=40632;60.000000%=47448;70.000000%=48496;80.000000%=49020;90.000000%=49545;95.000000%=49545;99.000000%=59506;99.500000%=67633;99.900000%=79167;99.950000%=79167;99.990000%=89653;0%=0;0%=0;0%=0;4893;89932;40021.252776;10885.335809;194949;211366;100.000000%;204996.750000;3642.844631;0.995969%;11.035608%;1145;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.87%;6.97%;89.77%;2.52%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;56116;0;0;0;2087808;2087808;99.78%;slaves;0;56133;0;0;0;2085420;2085420;99.66%;md0;0;56133;0;0;0;2085420;2085420;99.66%;slaves;0;7024;0;7015;0;262944;263117;98.72%;nvme0n4;0;7023;0;7014;0;251565;251709;97.46%;nvme0n2;0;7021;0;7014;0;275327;275520;98.72%;nvme0n5;0;7021;0;7014;0;253698;253841;97.68%;nvme0n3;0;7034;0;7020;0;271189;271399;97.97%
+##### Disco seq. escrita (fio 1M) (5/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;6154240;204888;199;30037;479;20895;629.222009;379.406662;5102;82364;39385.812357;12075.670786;1.000000%=20054;5.000000%=20578;10.000000%=21102;20.000000%=23461;30.000000%=29491;40.000000%=31588;50.000000%=47972;60.000000%=48496;70.000000%=49020;80.000000%=49020;90.000000%=49545;95.000000%=49545;99.000000%=50593;99.500000%=58458;99.900000%=74973;99.950000%=76021;99.990000%=82313;0%=0;0%=0;0%=0;5739;82943;40014.990504;12085.501541;194560;217523;100.000000%;205052.183333;2755.614420;1.118658%;11.542815%;1236;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.27%;0.82%;96.98%;2.05%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;56100;0;0;0;2126412;2126412;99.79%;slaves;0;56157;0;0;0;2125556;2125556;99.62%;md0;0;56157;0;0;0;2125556;2125556;99.62%;slaves;0;7027;0;7018;0;267112;267241;99.55%;nvme0n4;0;7037;0;7023;0;258243;258390;99.37%;nvme0n2;0;7025;0;7018;0;282856;282969;99.55%;nvme0n5;0;7023;0;7016;0;248603;248747;96.39%;nvme0n3;0;7025;0;7018;0;278746;278858;98.53%
+##### Disco seq. escrita (fio 1M) (6/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;6152192;204956;199;30017;474;49357;634.126472;1000.644837;5946;97071;39366.003196;8957.399660;1.000000%=19791;5.000000%=20578;10.000000%=21889;20.000000%=30801;30.000000%=38535;40.000000%=39059;50.000000%=39583;60.000000%=40108;70.000000%=47448;80.000000%=48496;90.000000%=49020;95.000000%=49545;99.000000%=50069;99.500000%=52166;99.900000%=71827;99.950000%=78118;99.990000%=96993;0%=0;0%=0;0%=0;6587;97646;40000.085588;8957.397217;192512;214610;100.000000%;204998.766667;5637.443730;1.156050%;11.144057%;1015;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.28%;1.40%;97.10%;1.33%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;56060;0;0;0;2112232;2112232;99.79%;slaves;0;56117;0;0;0;2110692;2110692;99.67%;md0;0;56117;0;0;0;2110692;2110692;99.67%;slaves;0;7022;0;7013;0;265705;265875;99.51%;nvme0n4;0;7033;0;7019;0;261123;261304;99.46%;nvme0n2;0;7019;0;7012;0;276151;276315;99.51%;nvme0n5;0;7019;0;7012;0;254379;254554;96.50%;nvme0n3;0;7019;0;7012;0;271167;271330;97.50%
+##### Disco seq. escrita (fio 1M) (7/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;6153216;204984;199;30018;500;38025;657.405532;507.051128;8003;79990;39335.306893;2016.493268;1.000000%=36438;5.000000%=36962;10.000000%=37486;20.000000%=38010;30.000000%=38535;40.000000%=39059;50.000000%=39583;60.000000%=39583;70.000000%=40108;80.000000%=40632;90.000000%=41156;95.000000%=41680;99.000000%=42205;99.500000%=42729;99.900000%=51642;99.950000%=78118;99.990000%=80216;0%=0;0%=0;0%=0;8634;80793;39992.626777;1982.339996;196608;213418;100.000000%;205063.583333;6683.824347;1.452510%;11.786654%;1262;0;37;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.08%;0.05%;99.87%;0.12%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;56088;0;0;0;1907364;1907364;99.80%;slaves;0;56141;0;0;0;1905808;1905808;99.69%;md0;0;56141;0;0;0;1905808;1905808;99.69%;slaves;0;7025;0;7016;0;239529;239574;99.50%;nvme0n4;0;7035;0;7021;0;233186;233236;99.50%;nvme0n2;0;7023;0;7016;0;229256;229296;85.15%;nvme0n5;0;7021;0;7014;0;229473;229513;98.53%;nvme0n3;0;7023;0;7016;0;266201;266251;99.34%
+##### Disco seq. escrita (fio 1M) (8/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;6154240;204943;199;30029;471;49750;617.108846;898.467261;5924;96819;39381.172142;10954.037499;1.000000%=20316;5.000000%=21102;10.000000%=21364;20.000000%=28704;30.000000%=29753;40.000000%=39059;50.000000%=41156;60.000000%=47972;70.000000%=48496;80.000000%=49020;90.000000%=49545;95.000000%=49545;99.000000%=50069;99.500000%=52166;99.900000%=70778;99.950000%=71827;99.990000%=96993;0%=0;0%=0;0%=0;6486;97391;39998.241182;10959.655669;198656;211366;100.000000%;205074.133333;3058.535927;1.282137%;10.896497%;1264;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.25%;0.37%;97.93%;1.57%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;56088;0;0;0;2004972;2004972;99.79%;slaves;0;56146;0;0;0;2004268;2004268;99.64%;md0;0;56146;0;0;0;2004268;2004268;99.64%;slaves;0;7025;0;7017;0;251807;251944;99.56%;nvme0n4;0;7034;0;7022;0;247223;247372;99.56%;nvme0n2;0;7022;0;7016;0;241389;241509;87.46%;nvme0n5;0;7022;0;7016;0;241721;241856;97.71%;nvme0n3;0;7022;0;7016;0;276896;277042;99.16%
+##### Disco seq. escrita (fio 1M) (9/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;6153216;204813;199;30043;465;37321;613.105945;666.989047;5015;78168;39409.329381;9320.309769;1.000000%=20578;5.000000%=21364;10.000000%=21889;20.000000%=29491;30.000000%=38010;40.000000%=39059;50.000000%=39583;60.000000%=40632;70.000000%=47972;80.000000%=48496;90.000000%=49545;95.000000%=49545;99.000000%=50069;99.500000%=57409;99.900000%=76021;99.950000%=77070;99.990000%=78118;0%=0;0%=0;0%=0;5643;78758;40022.385404;9328.655582;196608;213418;100.000000%;205032.033333;3676.771880;1.288197%;10.851475%;1269;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.20%;0.27%;98.38%;1.27%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;56104;0;0;0;1978156;1978156;99.79%;slaves;0;56141;0;0;0;1976508;1976508;99.64%;md0;0;56141;0;0;0;1976508;1976508;99.64%;slaves;0;7025;0;7016;0;248594;248700;99.48%;nvme0n4;0;7035;0;7021;0;243150;243270;99.48%;nvme0n2;0;7023;0;7016;0;238551;238640;89.64%;nvme0n5;0;7021;0;7014;0;238271;238379;96.40%;nvme0n3;0;7023;0;7016;0;274406;274513;99.28%
+##### Disco seq. escrita (fio 1M) (10/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;6155264;204984;199;30028;491;39232;617.407935;775.027580;8029;79520;39375.383107;8697.105436;1.000000%=20054;5.000000%=20840;10.000000%=22151;20.000000%=30801;30.000000%=38535;40.000000%=39059;50.000000%=39583;60.000000%=40632;70.000000%=46923;80.000000%=48496;90.000000%=49020;95.000000%=49545;99.000000%=50069;99.500000%=50593;99.900000%=69730;99.950000%=77070;99.990000%=79167;0%=0;0%=0;0%=0;8674;80264;39992.792419;8698.507032;196608;213418;100.000000%;205128.300000;5345.807771;0.875878%;11.273187%;1230;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.08%;0.77%;97.58%;1.68%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;56104;0;0;0;2041816;2041816;99.80%;slaves;0;56157;0;0;0;2040532;2040532;99.68%;md0;0;56157;0;0;0;2040532;2040532;99.68%;slaves;0;7027;0;7018;0;257191;257364;99.58%;nvme0n4;0;7037;0;7023;0;244221;244409;99.12%;nvme0n2;0;7025;0;7018;0;275687;275853;99.58%;nvme0n5;0;7023;0;7016;0;237448;237622;97.96%;nvme0n3;0;7025;0;7018;0;271409;271572;98.88%
+##### Disco seq. leitura (fio 1M) (1/10)
+3;fio-3.41;teste;0;0;6155264;204922;199;30037;46;1862;99.786540;62.189622;806;83445;39912.243875;12833.681828;1.000000%=19005;5.000000%=19791;10.000000%=20316;20.000000%=20840;30.000000%=30277;40.000000%=32112;50.000000%=49020;60.000000%=49545;70.000000%=50069;80.000000%=50069;90.000000%=50593;95.000000%=50593;99.000000%=51118;99.500000%=61603;99.900000%=73924;99.950000%=83361;99.990000%=83361;0%=0;0%=0;0%=0;873;83505;40012.010307;12834.918984;194949;215040;100.000000%;205098.800000;4290.594664;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.073245%;2.124118%;4211;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.07%;0.07%;0.02%;0.08%;5.63%;71.77%;22.49%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;56096;5;0;0;2190248;152;2190400;99.81%;slaves;56160;4;0;0;2163788;100;2163888;99.68%;md0;56160;4;0;0;2163788;100;2163888;99.68%;slaves;7020;1;7020;0;271950;59;272049;98.29%;nvme0n4;7020;1;7020;0;257184;49;257283;97.88%;nvme0n2;7020;2;7020;0;287103;30;287162;98.17%;nvme0n5;7020;3;7020;1;259522;128;259700;98.29%;nvme0n3;7020;1;7020;0;283993;29;284053;97.63%
+##### Disco seq. leitura (fio 1M) (2/10)
+3;fio-3.41;teste;0;0;6156288;204888;199;30047;51;1859;105.631426;66.442213;1163;82403;39905.123802;12692.474306;1.000000%=19005;5.000000%=19791;10.000000%=20054;20.000000%=21102;30.000000%=30277;40.000000%=32636;50.000000%=49020;60.000000%=49545;70.000000%=50069;80.000000%=50069;90.000000%=50593;95.000000%=50593;99.000000%=51118;99.500000%=52166;99.900000%=70778;99.950000%=78118;99.990000%=82313;0%=0;0%=0;0%=0;1257;82495;40010.730995;12693.958599;192512;215040;100.000000%;204949.633333;3304.065241;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.039939%;2.286494%;4170;0;37;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.05%;0.00%;0.05%;6.18%;70.86%;22.98%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;56053;0;0;0;2193324;0;2193324;99.79%;slaves;56144;0;0;0;2166004;0;2166004;99.64%;md0;56144;0;0;0;2166004;0;2166004;99.64%;slaves;7018;0;7018;0;271140;0;271140;98.10%;nvme0n4;7018;0;7018;0;256812;0;256812;97.91%;nvme0n2;7018;0;7018;0;286667;0;286667;97.80%;nvme0n5;7018;0;7018;0;257337;0;257337;98.10%;nvme0n3;7018;0;7018;0;283746;0;283745;97.59%
+##### Disco seq. leitura (fio 1M) (3/10)
+3;fio-3.41;teste;0;0;6153216;204915;199;30028;48;1119;75.743815;24.511254;891;99306;39936.223591;12977.961751;1.000000%=19005;5.000000%=20054;10.000000%=20054;20.000000%=20840;30.000000%=30277;40.000000%=31064;50.000000%=49020;60.000000%=49545;70.000000%=50069;80.000000%=50069;90.000000%=50593;95.000000%=50593;99.000000%=59506;99.500000%=62128;99.900000%=78118;99.950000%=80216;99.990000%=99090;0%=0;0%=0;0%=0;962;99356;40011.968992;12979.483396;194560;215040;100.000000%;205023.566667;3775.224548;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.119892%;1.601892%;4812;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.03%;0.15%;0.00%;0.03%;5.46%;70.43%;24.01%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;56080;0;0;0;2193040;0;2193040;99.81%;slaves;56144;0;0;0;2165156;0;2165156;99.67%;md0;56144;0;0;0;2165156;0;2165156;99.67%;slaves;7018;0;7018;0;271382;0;271381;98.05%;nvme0n4;7018;0;7018;0;256330;0;256330;98.05%;nvme0n2;7018;0;7018;0;287440;0;287440;97.91%;nvme0n5;7018;0;7018;0;257232;0;257231;98.05%;nvme0n3;7018;0;7018;0;284526;0;284526;97.65%
+##### Disco seq. leitura (fio 1M) (4/10)
+3;fio-3.41;teste;0;0;6152192;204840;199;30034;57;651;93.491792;20.263183;784;95900;39924.733665;11868.943174;1.000000%=18481;5.000000%=19791;10.000000%=20054;20.000000%=29491;30.000000%=30539;40.000000%=39583;50.000000%=41680;60.000000%=49020;70.000000%=49545;80.000000%=50069;90.000000%=50593;95.000000%=51118;99.000000%=52166;99.500000%=61603;99.900000%=76021;99.950000%=82313;99.990000%=95944;0%=0;0%=0;0%=0;899;96003;40018.223748;11870.652134;196608;215040;100.000000%;205023.933333;4820.031563;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.143176%;1.934539%;4046;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.05%;0.03%;0.03%;0.15%;6.40%;72.65%;20.80%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;56056;0;0;0;2136812;0;2136812;99.82%;slaves;56080;0;0;0;2111184;0;2111184;99.64%;md0;56080;0;0;0;2111184;0;2111184;99.64%;slaves;7010;0;7010;0;263197;0;263197;98.43%;nvme0n4;7010;0;7010;0;245366;0;245366;98.39%;nvme0n2;7010;0;7010;0;282046;0;282046;98.34%;nvme0n5;7010;0;7010;0;246553;0;246553;98.43%;nvme0n3;7010;0;7010;0;278823;0;278823;98.26%
+##### Disco seq. leitura (fio 1M) (5/10)
+3;fio-3.41;teste;0;0;6159360;204984;199;30048;50;503;79.702010;19.500618;837;80552;39922.942188;8842.513953;1.000000%=19267;5.000000%=20316;10.000000%=29229;20.000000%=38535;30.000000%=39059;40.000000%=39583;50.000000%=40108;60.000000%=40632;70.000000%=41156;80.000000%=49545;90.000000%=50069;95.000000%=50593;99.000000%=51118;99.500000%=52166;99.900000%=76021;99.950000%=76021;99.990000%=80216;0%=0;0%=0;0%=0;944;80623;40002.638348;8843.846704;196608;215040;100.000000%;205126.233333;4550.095102;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.083203%;1.727294%;4908;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.03%;0.03%;0.02%;0.07%;2.70%;86.38%;10.89%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;56112;0;0;0;2172092;0;2172092;99.81%;slaves;56176;0;0;0;2142320;0;2142320;99.20%;md0;56176;0;0;0;2142320;0;2142320;99.20%;slaves;7022;0;7022;0;266965;0;266965;98.66%;nvme0n4;7022;0;7022;0;256264;0;256264;97.89%;nvme0n2;7022;0;7022;0;278911;0;278911;98.66%;nvme0n5;7022;0;7022;0;257630;0;257630;97.96%;nvme0n3;7022;0;7022;0;275057;0;275057;97.85%
+##### Disco seq. leitura (fio 1M) (6/10)
+3;fio-3.41;teste;0;0;6155264;204847;199;30048;54;229;76.524600;14.419177;1120;78104;39939.101876;12587.213998;1.000000%=19005;5.000000%=20054;10.000000%=20316;20.000000%=21889;30.000000%=30277;40.000000%=40632;50.000000%=49020;60.000000%=49545;70.000000%=50069;80.000000%=50069;90.000000%=50593;95.000000%=50593;99.000000%=51118;99.500000%=51118;99.900000%=60030;99.950000%=70778;99.990000%=78118;0%=0;0%=0;0%=0;1187;78165;40015.621422;12588.555352;197002;212992;100.000000%;204942.633333;1949.337636;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.099844%;1.644091%;5048;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.02%;0.00%;0.02%;4.83%;71.40%;23.85%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;56020;0;0;0;2150132;0;2150132;99.81%;slaves;56120;0;0;0;2115176;0;2115176;99.46%;md0;56120;0;0;0;2115176;0;2115176;99.46%;slaves;7015;0;7015;0;266733;0;266733;97.94%;nvme0n4;7014;0;7014;0;253107;0;253107;97.94%;nvme0n2;7016;0;7016;0;281458;0;281458;97.84%;nvme0n5;7014;0;7014;0;253942;0;253943;97.77%;nvme0n3;7016;0;7016;0;278426;0;278427;97.51%
+##### Disco seq. leitura (fio 1M) (7/10)
+3;fio-3.41;teste;0;0;6156288;204956;199;30037;50;2959;92.948861;58.209255;909;80540;39914.425452;7648.035037;1.000000%=19267;5.000000%=20316;10.000000%=30277;20.000000%=39059;30.000000%=39583;40.000000%=39583;50.000000%=40108;60.000000%=40108;70.000000%=40632;80.000000%=41156;90.000000%=50069;95.000000%=50069;99.000000%=51118;99.500000%=61079;99.900000%=77070;99.950000%=77070;99.990000%=80216;0%=0;0%=0;0%=0;1007;80603;40007.362910;7648.630713;196608;213418;100.000000%;205138.933333;6623.610593;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.099880%;1.957651%;4171;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.03%;0.08%;0.00%;0.10%;2.23%;89.74%;7.93%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;56056;0;0;0;2127304;0;2127304;99.81%;slaves;56120;0;0;0;2101716;0;2101716;99.01%;md0;56120;0;0;0;2101716;0;2101716;99.01%;slaves;7015;0;7015;0;260971;0;260971;98.32%;nvme0n4;7014;0;7014;0;246815;0;246815;97.97%;nvme0n2;7016;0;7016;0;277217;0;277217;98.32%;nvme0n5;7014;0;7014;0;246059;0;246058;97.67%;nvme0n3;7016;0;7016;0;273796;0;273795;98.17%
+##### Disco seq. leitura (fio 1M) (8/10)
+3;fio-3.41;teste;0;0;6151168;204881;199;30023;46;324;77.655217;17.808316;830;96491;39931.536130;13463.141494;1.000000%=11993;5.000000%=12386;10.000000%=21364;20.000000%=22937;30.000000%=28442;40.000000%=39059;50.000000%=49020;60.000000%=49545;70.000000%=50069;80.000000%=50069;90.000000%=50593;95.000000%=50593;99.000000%=51118;99.500000%=60030;99.900000%=78118;99.950000%=85458;99.990000%=96993;0%=0;0%=0;0%=0;914;96577;40009.207270;13464.089907;198656;208896;100.000000%;204957.200000;989.350425;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.179868%;1.595497%;4707;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.07%;0.03%;0.02%;0.13%;7.57%;67.75%;24.55%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;56076;0;0;0;2049068;0;2049068;99.79%;slaves;56120;0;0;0;2025020;0;2025020;99.64%;md0;56120;0;0;0;2025020;0;2025020;99.64%;slaves;7015;0;7015;0;253951;0;253951;99.21%;nvme0n4;7014;0;7014;0;240309;0;240309;93.47%;nvme0n2;7016;0;7016;0;251672;0;251672;97.82%;nvme0n5;7014;0;7014;0;274965;0;274965;99.21%;nvme0n3;7016;0;7016;0;248860;0;248861;97.43%
+##### Disco seq. leitura (fio 1M) (9/10)
+3;fio-3.41;teste;0;0;6151168;204813;199;30033;55;2819;85.805996;57.048944;1133;71112;39946.597860;12470.702651;1.000000%=20054;5.000000%=20840;10.000000%=21102;20.000000%=23461;30.000000%=29229;40.000000%=39583;50.000000%=49020;60.000000%=49545;70.000000%=50069;80.000000%=50069;90.000000%=50593;95.000000%=50593;99.000000%=51118;99.500000%=51118;99.900000%=67633;99.950000%=70778;99.990000%=70778;0%=0;0%=0;0%=0;1230;71189;40032.394637;12472.864637;196608;212992;100.000000%;205010.433333;3334.679068;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.129861%;1.791422%;4628;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.03%;0.00%;0.00%;0.87%;72.47%;26.75%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;56064;0;0;0;2136832;0;2136832;99.83%;slaves;56088;0;0;0;2116492;0;2116492;99.69%;md0;56088;0;0;0;2116492;0;2116492;99.69%;slaves;7011;0;7011;0;265126;0;265126;99.23%;nvme0n4;7010;0;7010;0;252384;0;252384;89.28%;nvme0n2;7012;0;7012;0;261942;0;261942;98.45%;nvme0n5;7010;0;7010;0;287153;0;287153;99.23%;nvme0n3;7012;0;7012;0;259027;0;259027;98.02%
+##### Disco seq. leitura (fio 1M) (10/10)
+3;fio-3.41;teste;0;0;6150144;204752;199;30037;52;498;91.323776;27.362095;744;79900;39946.710351;10911.637436;1.000000%=22937;5.000000%=24248;10.000000%=24510;20.000000%=26083;30.000000%=38535;40.000000%=39583;50.000000%=40632;60.000000%=49020;70.000000%=49545;80.000000%=50069;90.000000%=50069;95.000000%=50593;99.000000%=56885;99.500000%=67633;99.900000%=77070;99.950000%=79167;99.990000%=80216;0%=0;0%=0;0%=0;993;79979;40038.030780;10912.635074;188793;212992;100.000000%;204927.200000;5014.607299;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;0.146491%;1.894393%;4544;0;36;0.0%;0.0%;0.0%;100.0%;0.0%;0.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.02%;0.03%;0.05%;0.00%;0.25%;0.52%;80.28%;18.97%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;56034;0;0;0;2083836;0;2083836;99.81%;slaves;56088;0;0;0;2063868;0;2063868;99.67%;md0;56088;0;0;0;2063868;0;2063868;99.67%;slaves;7011;0;7011;0;257631;0;257631;99.36%;nvme0n4;7010;0;7010;0;266774;0;266774;98.31%;nvme0n2;7012;0;7012;0;232170;0;232170;92.62%;nvme0n5;7010;0;7010;0;266888;0;266889;97.93%;nvme0n3;7012;0;7012;0;264693;0;264692;99.36%
+##### Disco aleat. escrita (fio 4k) (1/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;5920076;197329;49331;30001;5;3638;9.396385;7.807770;25;6871;638.671829;568.099372;1.000000%=73;5.000000%=86;10.000000%=100;20.000000%=158;30.000000%=228;40.000000%=276;50.000000%=436;60.000000%=708;70.000000%=856;80.000000%=1011;90.000000%=1515;95.000000%=1859;99.000000%=2506;99.500000%=2801;99.900000%=2998;99.950000%=3063;99.990000%=4685;0%=0;0%=0;0%=0;63;6878;648.068196;568.390584;175120;202784;100.000000%;197508.400000;5623.002784;11.386667%;46.406667%;123541;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.01%;9.76%;24.39%;17.49%;10.89%;16.97%;18.02%;2.46%;0.02%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;1725261;0;0;0;865176;865176;99.69%;slaves;0;1725493;0;0;0;859372;859372;99.53%;md0;0;1725493;0;0;0;859372;859372;99.53%;slaves;0;431377;0;1;0;214976;214977;80.08%;nvme0n4;0;431719;0;0;0;244889;244891;80.08%;nvme0n2;0;431250;0;0;0;201668;201670;76.91%;nvme0n5;0;431131;0;6;0;200970;200971;77.16%;nvme0n3;0;431411;0;0;0;212378;212379;78.05%
+##### Disco aleat. escrita (fio 4k) (2/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;5902536;196738;49183;30002;5;3305;9.884738;9.489484;2;9905;640.102148;562.567829;1.000000%=73;5.000000%=87;10.000000%=102;20.000000%=168;30.000000%=238;40.000000%=288;50.000000%=448;60.000000%=700;70.000000%=856;80.000000%=1011;90.000000%=1466;95.000000%=1843;99.000000%=2506;99.500000%=2801;99.900000%=3031;99.950000%=3129;99.990000%=4685;0%=0;0%=0;0%=0;63;9950;649.986855;562.999592;167262;202773;100.000000%;196915.916667;6341.949260;11.076297%;49.085030%;130869;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.01%;0.00%;0.00%;0.01%;9.18%;22.86%;19.61%;11.47%;16.30%;18.19%;2.38%;0.02%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;1720397;0;0;0;834752;834752;99.71%;slaves;0;1720624;0;0;0;828240;828240;99.53%;md0;0;1720624;0;0;0;828240;828240;99.53%;slaves;0;430160;0;1;0;207781;207781;79.41%;nvme0n4;0;430469;0;0;0;231252;231252;79.41%;nvme0n2;0;430097;0;0;0;202748;202749;77.62%;nvme0n5;0;429912;0;6;0;195939;195940;77.35%;nvme0n3;0;430164;0;0;0;201185;201185;77.75%
+##### Disco aleat. escrita (fio 4k) (3/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;5807828;193587;48395;30001;6;4278;10.127177;9.536891;39;7250;650.436521;555.388505;1.000000%=73;5.000000%=87;10.000000%=103;20.000000%=171;30.000000%=240;40.000000%=292;50.000000%=528;60.000000%=741;70.000000%=872;80.000000%=1011;90.000000%=1400;95.000000%=1843;99.000000%=2473;99.500000%=2768;99.900000%=2998;99.950000%=3063;99.990000%=4620;0%=0;0%=0;0%=0;62;7257;660.563661;555.905379;148648;202332;100.000000%;193765.850000;11619.532433;11.950000%;49.323333%;109264;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.01%;9.05%;22.66%;17.51%;11.63%;18.49%;18.32%;2.33%;0.02%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;1695608;0;0;0;811144;811144;99.71%;slaves;0;1695736;0;0;0;804848;804848;99.51%;md0;0;1695736;0;0;0;804848;804848;99.51%;slaves;0;423938;0;1;0;201712;201712;77.19%;nvme0n4;0;424162;0;0;0;218315;218316;77.19%;nvme0n2;0;423857;0;0;0;192242;192243;74.66%;nvme0n5;0;423729;0;6;0;190435;190435;75.62%;nvme0n3;0;424006;0;0;0;205857;205857;77.00%
+##### Disco aleat. escrita (fio 4k) (4/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;5928648;197608;49401;30002;5;7007;9.577161;9.564897;26;13756;637.544029;566.350474;1.000000%=73;5.000000%=86;10.000000%=100;20.000000%=160;30.000000%=232;40.000000%=280;50.000000%=436;60.000000%=700;70.000000%=856;80.000000%=1003;90.000000%=1499;95.000000%=1859;99.000000%=2473;99.500000%=2768;99.900000%=2998;99.950000%=3063;99.990000%=4554;0%=0;0%=0;0%=0;63;13763;647.121378;566.596167;177304;203112;100.000000%;197793.750000;5509.498823;11.599613%;47.111763%;130146;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.01%;9.71%;23.76%;18.37%;10.97%;16.88%;17.87%;2.42%;0.02%;0.01%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;1716893;0;0;0;851220;851220;99.70%;slaves;0;1728761;0;0;0;851196;851196;99.52%;md0;0;1728761;0;0;0;851196;851196;99.52%;slaves;0;432194;0;1;0;213970;213970;79.06%;nvme0n4;0;432515;0;0;0;235932;235932;79.06%;nvme0n2;0;432106;0;0;0;205031;205031;77.84%;nvme0n5;0;431928;0;6;0;196618;196618;77.06%;nvme0n3;0;432230;0;0;0;218302;218302;78.88%
+##### Disco aleat. escrita (fio 4k) (5/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;5919216;197294;49322;30002;6;4869;10.041109;9.888226;27;8287;638.099073;558.513834;1.000000%=73;5.000000%=87;10.000000%=103;20.000000%=168;30.000000%=240;40.000000%=292;50.000000%=444;60.000000%=692;70.000000%=847;80.000000%=1003;90.000000%=1449;95.000000%=1843;99.000000%=2473;99.500000%=2768;99.900000%=2998;99.950000%=3096;99.990000%=4685;0%=0;0%=0;0%=0;63;8295;648.140144;558.863958;166997;203024;100.000000%;197479.883333;6500.505454;11.572948%;49.885004%;124233;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.01%;9.08%;22.64%;20.09%;11.52%;16.42%;17.87%;2.37%;0.01%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;1729503;0;0;0;845588;845588;99.66%;slaves;0;1729679;0;0;0;839000;839000;99.44%;md0;0;1729679;0;0;0;839000;839000;99.44%;slaves;0;432424;0;1;0;209282;209283;79.04%;nvme0n4;0;432727;0;0;0;231135;231136;79.04%;nvme0n2;0;432341;0;0;0;195958;195960;76.51%;nvme0n5;0;432165;0;6;0;203370;203370;77.18%;nvme0n3;0;432464;0;0;0;206666;206666;77.42%
+##### Disco aleat. escrita (fio 4k) (6/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;5781376;192699;48173;30002;5;6419;10.633599;10.573663;3;8593;652.871523;554.024852;1.000000%=73;5.000000%=87;10.000000%=104;20.000000%=177;30.000000%=246;40.000000%=301;50.000000%=509;60.000000%=733;70.000000%=872;80.000000%=1028;90.000000%=1384;95.000000%=1826;99.000000%=2441;99.500000%=2768;99.900000%=2998;99.950000%=3129;99.990000%=4489;0%=0;0%=0;0%=0;62;8603;663.505207;554.869000;139030;203174;100.000000%;192867.833333;12499.525176;12.146262%;51.764941%;105854;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.01%;0.00%;0.00%;0.01%;8.75%;21.74%;19.21%;11.37%;17.52%;19.13%;2.28%;0.02%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;1679074;0;0;0;772928;772928;99.67%;slaves;0;1679285;0;0;0;766308;766308;99.40%;md0;0;1679285;0;0;0;766308;766308;99.40%;slaves;0;419826;0;1;0;192251;192251;75.58%;nvme0n4;0;420064;0;0;0;202796;202796;75.54%;nvme0n2;0;419705;0;0;0;184194;184194;73.99%;nvme0n5;0;419664;0;7;0;191368;191368;75.58%;nvme0n3;0;419873;0;0;0;190647;190649;75.16%
+##### Disco aleat. escrita (fio 4k) (7/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;5738740;191278;47818;30002;6;5744;10.286664;13.169979;2;8422;658.209530;570.159262;1.000000%=77;5.000000%=93;10.000000%=111;20.000000%=168;30.000000%=238;40.000000%=288;50.000000%=477;60.000000%=733;70.000000%=888;80.000000%=1044;90.000000%=1531;95.000000%=1859;99.000000%=2441;99.500000%=2768;99.900000%=3031;99.950000%=3162;99.990000%=5013;0%=0;0%=0;0%=0;64;8429;668.496154;571.545549;131126;202800;100.000000%;191465.783333;16148.711586;11.382954%;50.211660%;110559;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.01%;0.00%;0.00%;0.01%;6.86%;25.39%;18.43%;10.38%;16.52%;19.88%;2.51%;0.02%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;1684346;0;0;0;837352;837352;99.63%;slaves;0;1684442;0;0;0;830932;830932;99.26%;md0;0;1684442;0;0;0;830932;830932;99.26%;slaves;0;421115;0;1;0;207358;207360;78.20%;nvme0n4;0;421377;0;0;0;218627;218629;78.20%;nvme0n2;0;421016;0;7;0;192400;192401;76.47%;nvme0n5;0;420927;0;0;0;209679;209681;77.87%;nvme0n3;0;421143;0;0;0;208728;208729;77.05%
+##### Disco aleat. escrita (fio 4k) (8/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;5865636;195514;48877;30001;5;6129;9.990081;10.697790;30;8576;644.066784;565.879179;1.000000%=73;5.000000%=87;10.000000%=102;20.000000%=168;30.000000%=238;40.000000%=288;50.000000%=456;60.000000%=708;70.000000%=872;80.000000%=1019;90.000000%=1449;95.000000%=1843;99.000000%=2506;99.500000%=2801;99.900000%=3031;99.950000%=3489;99.990000%=6062;0%=0;0%=0;0%=0;63;8584;654.056829;566.425824;149232;203264;100.000000%;195613.000000;9270.824085;11.700000%;49.186667%;113900;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.01%;9.23%;23.04%;19.16%;10.84%;16.70%;18.63%;2.35%;0.04%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;1708916;0;0;0;830072;830072;99.72%;slaves;0;1709080;0;0;0;823780;823780;99.47%;md0;0;1709080;0;0;0;823780;823780;99.47%;slaves;0;427275;0;1;0;205721;205721;78.08%;nvme0n4;0;427541;0;0;0;224698;224697;78.08%;nvme0n2;0;427165;0;7;0;194547;194548;76.64%;nvme0n5;0;427035;0;0;0;192867;192867;76.78%;nvme0n3;0;427360;0;0;0;210773;210773;77.26%
+##### Disco aleat. escrita (fio 4k) (9/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;5862236;195401;48849;30001;6;5261;9.955949;10.445797;37;8859;644.490003;567.774501;1.000000%=73;5.000000%=86;10.000000%=101;20.000000%=164;30.000000%=234;40.000000%=284;50.000000%=456;60.000000%=716;70.000000%=872;80.000000%=1019;90.000000%=1449;95.000000%=1859;99.000000%=2506;99.500000%=2801;99.900000%=3031;99.950000%=3260;99.990000%=5341;0%=0;0%=0;0%=0;62;8873;654.445914;568.334956;144952;202368;100.000000%;195604.016667;9135.664477;11.500000%;49.010000%;115966;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.01%;9.37%;23.53%;18.35%;10.82%;16.75%;18.70%;2.45%;0.03%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;1703138;0;0;0;833176;833176;99.68%;slaves;0;1714701;0;0;0;832340;832340;99.50%;md0;0;1714701;0;0;0;832340;832340;99.50%;slaves;0;428680;0;1;0;208971;208972;78.04%;nvme0n4;0;429010;0;0;0;224172;224173;78.04%;nvme0n2;0;428604;0;7;0;197606;197607;75.89%;nvme0n5;0;428385;0;0;0;201873;201874;76.54%;nvme0n3;0;428723;0;0;0;212234;212234;77.17%
+##### Disco aleat. escrita (fio 4k) (10/10)
+3;fio-3.41;teste;0;0;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;5880560;196012;49001;30001;6;11017;9.854711;13.140114;3;12669;642.518020;568.101146;1.000000%=73;5.000000%=86;10.000000%=101;20.000000%=164;30.000000%=236;40.000000%=284;50.000000%=448;60.000000%=708;70.000000%=864;80.000000%=1011;90.000000%=1482;95.000000%=1859;99.000000%=2506;99.500000%=2801;99.900000%=2998;99.950000%=3063;99.990000%=4751;0%=0;0%=0;0%=0;62;12677;652.372710;568.671044;170488;202581;100.000000%;196184.616667;7044.159863;11.253333%;48.863333%;118517;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.01%;0.00%;0.01%;0.01%;9.43%;23.24%;18.73%;10.89%;17.01%;18.22%;2.46%;0.01%;0.01%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;0;1719330;0;0;0;849996;849996;99.69%;slaves;0;1719497;0;0;0;843856;843856;99.52%;md0;0;1719497;0;0;0;843856;843856;99.52%;slaves;0;429879;0;1;0;211162;211162;78.02%;nvme0n4;0;430188;0;0;0;231734;231734;78.02%;nvme0n2;0;429815;0;7;0;199009;199008;76.21%;nvme0n5;0;429605;0;0;0;199753;199753;76.86%;nvme0n3;0;429910;0;0;0;214154;214155;77.87%
+##### Disco aleat. leitura (fio 4k) (1/10)
+3;fio-3.41;teste;0;0;5987068;199562;49889;30001;3;2880;6.449980;6.571920;54;12035;634.448514;568.229446;1.000000%=152;5.000000%=162;10.000000%=171;20.000000%=183;30.000000%=195;40.000000%=222;50.000000%=329;60.000000%=700;70.000000%=864;80.000000%=995;90.000000%=1564;95.000000%=1892;99.000000%=2441;99.500000%=2801;99.900000%=2998;99.950000%=3063;99.990000%=3883;0%=0;0%=0;0%=0;141;12040;640.898475;568.205240;190677;202664;100.000000%;199729.133333;2562.529487;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;10.316667%;35.593333%;252219;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;44.64%;8.92%;8.78%;18.22%;16.98%;2.45%;0.01%;0.01%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;1747170;5;0;0;1038988;0;1038988;99.79%;slaves;1747372;4;0;0;1021320;0;1021320;99.66%;md0;1747372;4;0;0;1021320;0;1021320;99.66%;slaves;436843;1;0;0;256174;0;256176;88.06%;nvme0n4;437330;1;0;0;280117;0;280118;88.06%;nvme0n2;436666;4;0;1;243721;1;243723;86.83%;nvme0n5;436572;1;0;0;244300;0;244300;87.41%;nvme0n3;436804;1;0;0;256560;2;256563;87.24%
+##### Disco aleat. leitura (fio 4k) (2/10)
+3;fio-3.41;teste;0;0;5986352;199531;49881;30002;3;6886;6.187677;8.867307;71;9163;634.812416;569.752748;1.000000%=154;5.000000%=162;10.000000%=171;20.000000%=183;30.000000%=195;40.000000%=216;50.000000%=329;60.000000%=708;70.000000%=864;80.000000%=987;90.000000%=1564;95.000000%=1892;99.000000%=2441;99.500000%=2834;99.900000%=3031;99.950000%=3063;99.990000%=3981;0%=0;0%=0;0%=0;75;9172;641.000081;569.736416;189891;202821;100.000000%;199722.116667;2535.280696;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;9.816339%;33.925536%;268367;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;45.66%;7.64%;8.76%;18.61%;16.87%;2.46%;0.01%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;1746904;0;0;0;1047552;0;1047552;99.79%;slaves;1747125;0;0;0;1025756;0;1025756;99.66%;md0;1747125;0;0;0;1025756;0;1025756;99.66%;slaves;436781;0;0;0;258410;0;258409;88.13%;nvme0n4;437255;0;0;0;284177;0;284177;88.13%;nvme0n2;436612;0;0;0;242964;0;242964;86.31%;nvme0n5;436513;0;0;0;246899;0;246899;86.80%;nvme0n3;436745;0;0;0;259600;0;259599;87.32%
+##### Disco aleat. leitura (fio 4k) (3/10)
+3;fio-3.41;teste;0;0;5986088;199522;49879;30002;3;1291;6.611251;5.555080;66;15167;634.300277;564.862107;1.000000%=152;5.000000%=162;10.000000%=171;20.000000%=183;30.000000%=197;40.000000%=226;50.000000%=337;60.000000%=700;70.000000%=856;80.000000%=995;90.000000%=1548;95.000000%=1875;99.000000%=2375;99.500000%=2801;99.900000%=2998;99.950000%=3063;99.990000%=3850;0%=0;0%=0;0%=0;70;15172;640.911507;564.846939;189763;202648;100.000000%;199711.466667;2551.408780;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;10.156328%;36.888770%;245832;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;43.71%;10.02%;8.93%;17.83%;17.09%;2.42%;0.01%;0.01%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;1746965;0;0;0;1035536;0;1035536;99.81%;slaves;1746977;0;0;0;1015924;0;1015924;99.68%;md0;1746977;0;0;0;1015924;0;1015924;99.68%;slaves;436744;0;0;0;254401;0;254400;87.89%;nvme0n4;437217;0;0;0;280319;0;280319;87.57%;nvme0n2;436570;0;0;0;243732;0;243732;86.78%;nvme0n5;436472;0;0;0;238640;0;238639;87.49%;nvme0n3;436718;0;0;0;254913;0;254913;87.89%
+##### Disco aleat. leitura (fio 4k) (4/10)
+3;fio-3.41;teste;0;0;5985180;199492;49872;30002;3;2696;6.381311;6.187044;51;12871;634.754356;566.768260;1.000000%=152;5.000000%=162;10.000000%=168;20.000000%=183;30.000000%=195;40.000000%=220;50.000000%=333;60.000000%=708;70.000000%=864;80.000000%=995;90.000000%=1548;95.000000%=1892;99.000000%=2441;99.500000%=2801;99.900000%=2998;99.950000%=3063;99.990000%=3457;0%=0;0%=0;0%=0;59;12877;641.135658;566.749256;190148;202693;100.000000%;199718.266667;2637.711147;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;9.583014%;35.908803%;255839;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;44.61%;8.83%;8.80%;18.33%;17.00%;2.43%;0.01%;0.01%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;1734508;0;0;0;1033292;0;1033292;99.79%;slaves;1746187;0;0;0;1022212;0;1022212;99.64%;md0;1746187;0;0;0;1022212;0;1022212;99.64%;slaves;436546;0;0;0;255701;0;255701;88.25%;nvme0n4;437009;0;0;0;282817;0;282817;88.06%;nvme0n2;436375;0;0;0;242226;0;242226;87.01%;nvme0n5;436271;0;0;0;241466;0;241466;87.12%;nvme0n3;436532;0;0;0;256295;0;256295;88.25%
+##### Disco aleat. leitura (fio 4k) (5/10)
+3;fio-3.41;teste;0;0;5988340;199604;49900;30001;3;1523;6.374964;4.918274;66;10399;634.317437;568.143513;1.000000%=152;5.000000%=162;10.000000%=168;20.000000%=183;30.000000%=195;40.000000%=220;50.000000%=325;60.000000%=700;70.000000%=864;80.000000%=995;90.000000%=1581;95.000000%=1892;99.000000%=2408;99.500000%=2801;99.900000%=2998;99.950000%=3031;99.990000%=3325;0%=0;0%=0;0%=0;92;10403;640.692430;568.110134;190356;203056;100.000000%;199791.600000;2613.678324;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;10.313333%;34.976667%;255900;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;45.00%;8.59%;8.81%;18.11%;17.04%;2.44%;0.01%;0.01%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;1747743;0;0;0;1038604;0;1038604;99.82%;slaves;1747894;0;0;0;1021152;0;1021152;99.70%;md0;1747894;0;0;0;1021152;0;1021152;99.70%;slaves;436973;0;0;0;256515;0;256515;87.71%;nvme0n4;437464;0;0;0;282340;0;282339;87.71%;nvme0n2;436799;0;0;0;244637;0;244637;86.97%;nvme0n5;436704;0;0;0;241559;0;241559;87.06%;nvme0n3;436927;0;0;0;257525;0;257525;87.25%
+##### Disco aleat. leitura (fio 4k) (6/10)
+3;fio-3.41;teste;0;0;5988708;199603;49899;30003;4;1363;6.705403;6.035505;60;13217;633.863112;556.433486;1.000000%=154;5.000000%=164;10.000000%=173;20.000000%=187;30.000000%=203;40.000000%=238;50.000000%=346;60.000000%=692;70.000000%=856;80.000000%=987;90.000000%=1499;95.000000%=1875;99.000000%=2310;99.500000%=2768;99.900000%=2998;99.950000%=3063;99.990000%=3293;0%=0;0%=0;0%=0;74;13222;640.568491;556.426299;189691;202728;100.000000%;199799.266667;2502.643679;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;11.172588%;36.887541%;249129;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;41.78%;11.97%;9.25%;17.59%;17.05%;2.37%;0.01%;0.01%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;1746078;0;0;0;1029860;0;1029860;99.80%;slaves;1746316;0;0;0;1011484;0;1011484;99.64%;md0;1746316;0;0;0;1011484;0;1011484;99.64%;slaves;436579;0;0;0;253492;0;253493;89.21%;nvme0n4;437042;0;0;0;278243;0;278244;89.21%;nvme0n2;436409;0;0;0;243443;0;243443;88.65%;nvme0n5;436301;0;0;0;239172;0;239172;87.44%;nvme0n3;436564;0;0;0;253113;0;253114;88.00%
+##### Disco aleat. leitura (fio 4k) (7/10)
+3;fio-3.41;teste;0;0;5978444;199268;49816;30002;3;5623;6.082869;6.323589;38;13489;635.796066;573.501454;1.000000%=152;5.000000%=162;10.000000%=168;20.000000%=181;30.000000%=193;40.000000%=214;50.000000%=317;60.000000%=708;70.000000%=872;80.000000%=995;90.000000%=1581;95.000000%=1892;99.000000%=2473;99.500000%=2834;99.900000%=3031;99.950000%=3063;99.990000%=3915;0%=0;0%=0;0%=0;72;13495;641.878933;573.495075;183464;202960;100.000000%;199463.033333;3327.112353;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;9.169694%;33.905536%;269091;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.01%;0.01%;46.02%;7.36%;8.52%;18.68%;16.92%;2.49%;0.01%;0.01%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;1744466;0;0;0;1056360;0;1056360;99.78%;slaves;1744702;0;0;0;1036120;0;1036120;99.66%;md0;1744702;0;0;0;1036120;0;1036120;99.66%;slaves;436175;0;0;0;260009;0;260009;87.55%;nvme0n4;436654;0;0;0;282803;0;282803;87.55%;nvme0n2;436034;0;0;0;250612;0;250612;87.13%;nvme0n5;435849;0;0;0;243767;0;243767;86.69%;nvme0n3;436165;0;0;0;262854;0;262854;86.76%
+##### Disco aleat. leitura (fio 4k) (8/10)
+3;fio-3.41;teste;0;0;5986192;199526;49880;30002;3;2677;6.449344;5.978188;55;13836;634.524231;569.523181;1.000000%=154;5.000000%=162;10.000000%=171;20.000000%=183;30.000000%=195;40.000000%=220;50.000000%=325;60.000000%=700;70.000000%=864;80.000000%=995;90.000000%=1564;95.000000%=1892;99.000000%=2441;99.500000%=2801;99.900000%=3031;99.950000%=3063;99.990000%=4227;0%=0;0%=0;0%=0;112;13840;640.973560;569.488244;188833;203062;100.000000%;199719.716667;2676.136686;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;10.302990%;35.145495%;253599;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.00%;0.01%;45.00%;8.55%;8.82%;18.22%;16.96%;2.45%;0.01%;0.01%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;1747261;0;0;0;1043600;0;1043600;99.79%;slaves;1747411;0;0;0;1025932;0;1025932;99.66%;md0;1747411;0;0;0;1025932;0;1025932;99.66%;slaves;436852;0;0;0;257229;0;257229;88.81%;nvme0n4;437344;0;0;0;282216;0;282216;88.81%;nvme0n2;436679;0;0;0;242231;0;242231;87.14%;nvme0n5;436579;0;0;0;244490;0;244490;86.57%;nvme0n3;436809;0;0;0;259982;0;259982;87.42%
+##### Disco aleat. leitura (fio 4k) (9/10)
+3;fio-3.41;teste;0;0;5976076;199182;49794;30003;3;6461;6.848374;8.146344;49;13911;635.160745;568.355867;1.000000%=154;5.000000%=164;10.000000%=171;20.000000%=185;30.000000%=199;40.000000%=234;50.000000%=346;60.000000%=692;70.000000%=856;80.000000%=995;90.000000%=1531;95.000000%=1875;99.000000%=2441;99.500000%=2801;99.900000%=3031;99.950000%=3096;99.990000%=5144;0%=0;0%=0;0%=0;58;13916;642.009112;568.392876;190296;203118;100.000000%;199402.516667;2909.084104;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;10.612626%;38.157456%;236006;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.01%;0.01%;42.38%;11.47%;9.09%;17.57%;17.00%;2.47%;0.02%;0.01%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;1733019;0;0;0;1014780;0;1014780;99.78%;slaves;1744633;0;0;0;1002344;0;1002344;99.56%;md0;1744633;0;0;0;1002344;0;1002344;99.56%;slaves;436158;0;0;0;250943;0;250943;88.27%;nvme0n4;436634;0;0;0;274926;0;274925;88.27%;nvme0n2;436022;0;0;0;240658;0;240658;87.19%;nvme0n5;435833;0;0;0;237538;0;237539;87.13%;nvme0n3;436144;0;0;0;250650;0;250650;87.54%
+##### Disco aleat. leitura (fio 4k) (10/10)
+3;fio-3.41;teste;0;0;5981256;199361;49839;30002;3;4150;6.472756;7.456856;47;9750;635.023397;562.919343;1.000000%=154;5.000000%=162;10.000000%=171;20.000000%=183;30.000000%=197;40.000000%=224;50.000000%=358;60.000000%=700;70.000000%=864;80.000000%=987;90.000000%=1515;95.000000%=1875;99.000000%=2408;99.500000%=2801;99.900000%=2998;99.950000%=3063;99.990000%=4112;0%=0;0%=0;0%=0;61;9755;641.496137;562.905875;190348;202989;100.000000%;199557.250000;2623.814435;0;0;0;0;0;0;0.000000;0.000000;0;0;0.000000;0.000000;1.000000%=0;5.000000%=0;10.000000%=0;20.000000%=0;30.000000%=0;40.000000%=0;50.000000%=0;60.000000%=0;70.000000%=0;80.000000%=0;90.000000%=0;95.000000%=0;99.000000%=0;99.500000%=0;99.900000%=0;99.950000%=0;99.990000%=0;0%=0;0%=0;0%=0;0;0;0.000000;0.000000;0;0;0.000000%;0.000000;0.000000;10.266324%;35.595480%;253060;0;36;0.0%;0.0%;0.0%;0.0%;0.0%;100.0%;0.0%;0.00%;0.00%;0.00%;0.00%;0.01%;0.01%;44.08%;8.99%;9.34%;18.32%;16.85%;2.41%;0.01%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;0.00%;dm-0;1745937;0;0;0;1037544;0;1037544;99.77%;slaves;1746124;0;0;0;1016924;0;1016924;99.60%;md0;1746124;0;0;0;1016924;0;1016924;99.60%;slaves;436531;0;0;0;255223;0;255222;87.83%;nvme0n4;436994;0;0;0;282794;0;282795;87.83%;nvme0n2;436364;0;0;0;242808;0;242807;87.33%;nvme0n5;436256;0;0;0;240264;0;240263;86.88%;nvme0n3;436510;0;0;0;255027;0;255026;86.77%
