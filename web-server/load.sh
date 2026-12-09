@@ -23,7 +23,7 @@ REPETICOES="${REPETICOES:-3}"
 DURACAO="${DURACAO:-30}"
 THREADS="${THREADS:-4}" # threads do wrk (client-side)
 ENDPOINTS="${ENDPOINTS:-ping cpu mem disk}"
-CONCORRENCIA="${CONCORRENCIA:-10 50 200}"
+CONCORRENCIA="${CONCORRENCIA:-1 4 16 64 256}"
 
 
 #Verificações
